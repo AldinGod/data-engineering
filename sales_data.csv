@@ -1,0 +1,2117 @@
+Date,Region,Product,Sales,Profit
+2025-01-01,Europe,Laptop,1289,271
+2025-01-01,Asia,Phone,877,286
+2025-01-01,America,Phone,771,156
+2025-01-01,Europe,Monitor,371,101
+2025-01-01,Europe,Monitor,278,71
+2025-01-01,Middle East,Laptop,1116,209
+2025-01-01,Europe,Laptop,1243,106
+2025-01-01,America,Phone,593,107
+2025-01-01,Africa,Monitor,254,61
+2025-01-01,Europe,Monitor,259,31
+2025-01-01,America,Monitor,365,74
+2025-01-01,Middle East,Phone,808,97
+2025-01-01,Middle East,Monitor,275,62
+2025-01-01,Asia,Laptop,992,244
+2025-01-01,America,Headphones,136,27
+2025-01-01,Asia,Tablet,545,190
+2025-01-01,America,Phone,798,116
+2025-01-01,Asia,Laptop,1348,181
+2025-01-02,Middle East,Laptop,1237,102
+2025-01-02,Asia,Tablet,480,112
+2025-01-02,Africa,Tablet,666,154
+2025-01-02,Europe,Headphones,147,29
+2025-01-02,Africa,Laptop,933,158
+2025-01-02,Middle East,Laptop,1117,328
+2025-01-02,Africa,Tablet,630,60
+2025-01-02,Africa,Tablet,629,121
+2025-01-02,Africa,Phone,718,188
+2025-01-03,Europe,Laptop,1385,394
+2025-01-03,America,Tablet,524,103
+2025-01-03,Europe,Phone,839,241
+2025-01-03,Europe,Headphones,139,28
+2025-01-03,Asia,Headphones,125,17
+2025-01-03,Asia,Phone,897,282
+2025-01-03,Asia,Tablet,593,172
+2025-01-03,America,Tablet,632,110
+2025-01-03,Europe,Monitor,316,103
+2025-01-03,America,Monitor,298,98
+2025-01-03,America,Phone,485,134
+2025-01-03,Middle East,Headphones,151,30
+2025-01-03,Asia,Monitor,304,24
+2025-01-03,America,Tablet,580,142
+2025-01-03,Europe,Phone,977,179
+2025-01-03,Europe,Tablet,527,97
+2025-01-03,Middle East,Tablet,682,165
+2025-01-03,Europe,Phone,736,188
+2025-01-03,Africa,Tablet,608,174
+2025-01-04,Middle East,Headphones,134,26
+2025-01-04,Middle East,Phone,752,88
+2025-01-04,Asia,Phone,835,198
+2025-01-04,America,Monitor,300,61
+2025-01-04,Africa,Tablet,472,89
+2025-01-04,Africa,Headphones,142,23
+2025-01-04,Africa,Headphones,146,36
+2025-01-04,Asia,Phone,1026,238
+2025-01-04,America,Monitor,311,66
+2025-01-04,Middle East,Laptop,854,186
+2025-01-04,Europe,Laptop,1210,474
+2025-01-05,America,Headphones,145,34
+2025-01-05,Africa,Laptop,1193,164
+2025-01-05,Middle East,Headphones,175,47
+2025-01-05,Africa,Headphones,167,26
+2025-01-05,Africa,Tablet,726,88
+2025-01-05,Africa,Laptop,1305,487
+2025-01-05,Europe,Monitor,255,45
+2025-01-05,Asia,Tablet,608,112
+2025-01-05,Europe,Tablet,460,103
+2025-01-05,Middle East,Phone,672,170
+2025-01-06,Europe,Tablet,517,169
+2025-01-06,Africa,Phone,706,139
+2025-01-06,Africa,Laptop,1346,180
+2025-01-06,Asia,Monitor,310,96
+2025-01-06,Africa,Phone,607,141
+2025-01-06,America,Tablet,623,171
+2025-01-06,America,Monitor,244,31
+2025-01-06,Africa,Laptop,1293,311
+2025-01-06,Africa,Tablet,622,151
+2025-01-06,Middle East,Laptop,1077,254
+2025-01-06,Europe,Tablet,626,106
+2025-01-06,Asia,Phone,1023,258
+2025-01-06,Europe,Phone,657,174
+2025-01-06,Africa,Laptop,1024,281
+2025-01-06,Europe,Headphones,176,28
+2025-01-07,Africa,Phone,915,227
+2025-01-07,America,Headphones,168,59
+2025-01-07,Africa,Phone,770,128
+2025-01-07,Asia,Monitor,259,42
+2025-01-07,Africa,Headphones,148,36
+2025-01-07,America,Monitor,312,86
+2025-01-07,America,Tablet,601,193
+2025-01-07,Middle East,Tablet,576,236
+2025-01-07,Middle East,Monitor,328,52
+2025-01-08,Europe,Phone,671,170
+2025-01-08,America,Laptop,1159,312
+2025-01-08,Asia,Laptop,1285,276
+2025-01-08,Africa,Monitor,261,29
+2025-01-08,America,Monitor,279,78
+2025-01-08,America,Laptop,1238,164
+2025-01-08,Europe,Laptop,1231,304
+2025-01-08,America,Laptop,1040,239
+2025-01-08,Europe,Tablet,605,84
+2025-01-08,Europe,Monitor,316,81
+2025-01-08,America,Tablet,697,204
+2025-01-08,Middle East,Phone,634,97
+2025-01-08,Africa,Phone,861,220
+2025-01-08,Africa,Monitor,323,158
+2025-01-08,Middle East,Phone,868,259
+2025-01-09,Middle East,Headphones,171,45
+2025-01-09,America,Laptop,1143,312
+2025-01-09,Europe,Headphones,132,26
+2025-01-09,Asia,Headphones,139,31
+2025-01-09,Middle East,Headphones,202,18
+2025-01-09,Europe,Laptop,1323,141
+2025-01-09,Europe,Headphones,139,41
+2025-01-09,Asia,Laptop,1211,175
+2025-01-09,America,Phone,714,191
+2025-01-09,America,Monitor,267,62
+2025-01-09,Middle East,Phone,805,140
+2025-01-09,Middle East,Phone,1057,279
+2025-01-09,Asia,Headphones,104,24
+2025-01-09,America,Laptop,1080,302
+2025-01-09,Middle East,Monitor,264,55
+2025-01-09,Europe,Laptop,1290,361
+2025-01-09,Africa,Laptop,983,193
+2025-01-09,Europe,Phone,743,129
+2025-01-09,America,Headphones,189,46
+2025-01-09,Middle East,Headphones,121,34
+2025-01-10,Middle East,Laptop,1581,462
+2025-01-10,America,Headphones,115,21
+2025-01-10,Europe,Headphones,178,30
+2025-01-10,Asia,Headphones,159,43
+2025-01-10,Asia,Headphones,129,27
+2025-01-10,Africa,Headphones,77,11
+2025-01-10,America,Phone,769,102
+2025-01-10,Asia,Phone,995,119
+2025-01-10,Europe,Monitor,280,64
+2025-01-10,Africa,Laptop,1459,174
+2025-01-10,Asia,Laptop,1409,310
+2025-01-11,Africa,Headphones,127,32
+2025-01-11,Africa,Monitor,308,54
+2025-01-11,America,Laptop,1212,233
+2025-01-11,Africa,Laptop,1220,324
+2025-01-11,America,Laptop,1485,198
+2025-01-11,Africa,Laptop,1583,131
+2025-01-11,America,Headphones,146,38
+2025-01-11,Europe,Monitor,312,55
+2025-01-12,Africa,Monitor,290,53
+2025-01-12,Europe,Monitor,273,76
+2025-01-12,Europe,Headphones,158,27
+2025-01-12,Africa,Monitor,340,82
+2025-01-12,Africa,Tablet,673,177
+2025-01-12,Asia,Phone,700,126
+2025-01-12,Asia,Phone,889,233
+2025-01-12,Asia,Headphones,149,34
+2025-01-12,America,Tablet,714,127
+2025-01-12,Middle East,Tablet,649,133
+2025-01-12,Europe,Laptop,1160,344
+2025-01-13,Africa,Monitor,337,93
+2025-01-13,Europe,Laptop,1434,317
+2025-01-13,Africa,Phone,881,174
+2025-01-13,Africa,Tablet,629,132
+2025-01-13,America,Tablet,608,159
+2025-01-13,Europe,Phone,701,256
+2025-01-13,Asia,Tablet,509,68
+2025-01-13,America,Headphones,176,48
+2025-01-13,Africa,Tablet,656,173
+2025-01-13,Africa,Monitor,299,47
+2025-01-13,Europe,Monitor,303,52
+2025-01-13,Asia,Laptop,1375,288
+2025-01-13,America,Tablet,525,103
+2025-01-13,Europe,Laptop,1274,230
+2025-01-13,Africa,Phone,701,166
+2025-01-14,Asia,Monitor,311,57
+2025-01-14,America,Tablet,557,131
+2025-01-14,America,Tablet,469,56
+2025-01-14,Africa,Headphones,133,27
+2025-01-14,Asia,Laptop,1255,405
+2025-01-14,Europe,Headphones,169,35
+2025-01-14,Asia,Laptop,1196,179
+2025-01-14,Europe,Tablet,598,119
+2025-01-14,America,Tablet,629,101
+2025-01-14,America,Headphones,161,52
+2025-01-14,Africa,Headphones,147,36
+2025-01-14,Africa,Laptop,1324,254
+2025-01-15,Europe,Phone,826,182
+2025-01-15,Africa,Laptop,1217,201
+2025-01-15,Asia,Monitor,301,76
+2025-01-15,Africa,Phone,974,279
+2025-01-15,Middle East,Phone,1058,175
+2025-01-15,Europe,Tablet,678,157
+2025-01-15,Asia,Laptop,1594,260
+2025-01-15,Asia,Phone,699,124
+2025-01-15,America,Laptop,817,149
+2025-01-16,Africa,Headphones,132,30
+2025-01-16,Africa,Phone,841,295
+2025-01-16,America,Phone,914,164
+2025-01-16,America,Headphones,129,32
+2025-01-16,Europe,Phone,641,223
+2025-01-16,Asia,Headphones,176,32
+2025-01-16,America,Tablet,445,140
+2025-01-16,America,Laptop,1179,361
+2025-01-16,Middle East,Laptop,913,162
+2025-01-16,Middle East,Phone,800,178
+2025-01-16,America,Headphones,139,36
+2025-01-16,Asia,Tablet,503,105
+2025-01-16,America,Phone,814,208
+2025-01-17,America,Headphones,166,23
+2025-01-17,Asia,Tablet,461,142
+2025-01-17,Europe,Tablet,629,105
+2025-01-17,Asia,Monitor,369,84
+2025-01-17,Middle East,Monitor,353,79
+2025-01-17,Asia,Laptop,1570,538
+2025-01-17,Europe,Tablet,577,166
+2025-01-17,America,Monitor,329,103
+2025-01-18,Europe,Laptop,1026,274
+2025-01-18,Africa,Headphones,173,16
+2025-01-18,Asia,Tablet,493,38
+2025-01-18,Middle East,Monitor,287,77
+2025-01-18,Africa,Laptop,1470,331
+2025-01-18,Middle East,Monitor,373,46
+2025-01-18,America,Tablet,446,96
+2025-01-18,Europe,Headphones,158,34
+2025-01-18,Europe,Monitor,206,44
+2025-01-18,Africa,Phone,643,171
+2025-01-18,Asia,Headphones,158,24
+2025-01-18,Europe,Tablet,553,80
+2025-01-19,Asia,Laptop,1188,340
+2025-01-19,Asia,Monitor,255,65
+2025-01-19,Asia,Headphones,138,22
+2025-01-19,Asia,Headphones,147,21
+2025-01-19,Asia,Monitor,275,37
+2025-01-19,America,Phone,1035,230
+2025-01-19,Middle East,Headphones,134,31
+2025-01-19,America,Monitor,294,60
+2025-01-19,Africa,Tablet,655,178
+2025-01-19,Middle East,Monitor,276,49
+2025-01-19,Europe,Tablet,575,33
+2025-01-19,Asia,Phone,618,195
+2025-01-19,Middle East,Monitor,374,75
+2025-01-19,Africa,Tablet,651,157
+2025-01-19,Middle East,Headphones,219,65
+2025-01-19,Middle East,Phone,784,120
+2025-01-19,Africa,Headphones,113,26
+2025-01-20,America,Laptop,1063,128
+2025-01-20,Asia,Monitor,270,38
+2025-01-20,Africa,Tablet,751,211
+2025-01-20,Europe,Phone,799,258
+2025-01-20,Asia,Phone,809,129
+2025-01-20,America,Phone,982,253
+2025-01-20,Europe,Laptop,1013,209
+2025-01-20,America,Headphones,130,16
+2025-01-20,Africa,Laptop,1366,483
+2025-01-20,Middle East,Headphones,118,30
+2025-01-20,Africa,Phone,721,134
+2025-01-20,Middle East,Headphones,136,21
+2025-01-20,Middle East,Phone,805,130
+2025-01-20,America,Laptop,1248,270
+2025-01-20,Europe,Headphones,144,22
+2025-01-20,America,Phone,730,199
+2025-01-20,Africa,Headphones,161,24
+2025-01-20,Europe,Monitor,304,82
+2025-01-20,America,Laptop,899,231
+2025-01-20,Middle East,Phone,720,187
+2025-01-21,Middle East,Monitor,265,24
+2025-01-21,Africa,Monitor,226,50
+2025-01-21,Asia,Headphones,155,24
+2025-01-21,Africa,Monitor,328,34
+2025-01-21,Middle East,Monitor,297,40
+2025-01-21,Middle East,Phone,721,161
+2025-01-21,Middle East,Headphones,130,25
+2025-01-21,Asia,Phone,920,165
+2025-01-21,Asia,Monitor,337,47
+2025-01-21,Middle East,Phone,863,276
+2025-01-21,Asia,Headphones,94,15
+2025-01-21,Europe,Tablet,651,133
+2025-01-21,America,Tablet,633,112
+2025-01-21,Asia,Tablet,607,126
+2025-01-21,Africa,Laptop,1410,335
+2025-01-21,America,Phone,840,160
+2025-01-21,America,Headphones,139,26
+2025-01-21,America,Phone,847,161
+2025-01-21,Europe,Headphones,156,56
+2025-01-21,Middle East,Tablet,678,133
+2025-01-22,Middle East,Headphones,177,33
+2025-01-22,Europe,Phone,555,82
+2025-01-22,Middle East,Headphones,107,20
+2025-01-22,Africa,Laptop,1203,405
+2025-01-22,Africa,Headphones,157,32
+2025-01-22,Middle East,Laptop,1349,87
+2025-01-22,Asia,Tablet,621,170
+2025-01-22,Middle East,Headphones,116,34
+2025-01-22,Africa,Monitor,315,60
+2025-01-22,Africa,Phone,875,331
+2025-01-22,Middle East,Phone,821,194
+2025-01-22,Asia,Headphones,139,22
+2025-01-22,Middle East,Laptop,1349,215
+2025-01-22,Middle East,Tablet,606,113
+2025-01-22,Middle East,Phone,857,208
+2025-01-22,Middle East,Phone,924,170
+2025-01-23,Africa,Laptop,1151,174
+2025-01-23,Middle East,Monitor,280,68
+2025-01-23,Africa,Laptop,1336,207
+2025-01-23,Europe,Headphones,169,53
+2025-01-23,America,Headphones,159,55
+2025-01-23,America,Laptop,1060,140
+2025-01-23,Asia,Headphones,109,35
+2025-01-23,Asia,Phone,878,189
+2025-01-23,Middle East,Tablet,625,88
+2025-01-23,Asia,Headphones,205,46
+2025-01-23,Asia,Headphones,152,41
+2025-01-23,Asia,Laptop,1286,303
+2025-01-23,Middle East,Laptop,1057,267
+2025-01-23,Africa,Laptop,1538,483
+2025-01-23,Asia,Phone,991,182
+2025-01-23,Europe,Laptop,1021,215
+2025-01-23,Europe,Phone,806,239
+2025-01-24,Europe,Monitor,223,72
+2025-01-24,America,Phone,781,148
+2025-01-24,America,Headphones,127,13
+2025-01-24,Europe,Monitor,337,75
+2025-01-24,America,Headphones,120,15
+2025-01-24,Asia,Tablet,569,191
+2025-01-24,America,Monitor,288,33
+2025-01-24,Africa,Laptop,1155,232
+2025-01-24,America,Tablet,357,77
+2025-01-24,Europe,Monitor,289,77
+2025-01-24,Europe,Tablet,766,228
+2025-01-25,Middle East,Headphones,143,20
+2025-01-25,America,Laptop,1663,372
+2025-01-25,Africa,Phone,801,174
+2025-01-25,Europe,Tablet,617,129
+2025-01-25,Africa,Laptop,1096,199
+2025-01-25,Africa,Laptop,1194,217
+2025-01-25,Asia,Monitor,267,60
+2025-01-25,Middle East,Tablet,577,187
+2025-01-25,Europe,Monitor,180,53
+2025-01-25,Asia,Laptop,1424,106
+2025-01-25,Middle East,Headphones,142,27
+2025-01-25,Europe,Headphones,118,19
+2025-01-25,Asia,Headphones,125,42
+2025-01-25,America,Headphones,171,52
+2025-01-25,America,Monitor,332,46
+2025-01-25,Asia,Monitor,276,70
+2025-01-25,Africa,Headphones,122,32
+2025-01-26,Middle East,Monitor,289,55
+2025-01-26,Asia,Tablet,663,166
+2025-01-26,America,Laptop,1135,341
+2025-01-26,Asia,Headphones,125,32
+2025-01-26,America,Headphones,163,32
+2025-01-26,Africa,Monitor,314,41
+2025-01-26,Middle East,Tablet,683,141
+2025-01-26,Europe,Headphones,138,40
+2025-01-26,Asia,Phone,715,86
+2025-01-26,Middle East,Phone,613,160
+2025-01-26,Asia,Tablet,484,165
+2025-01-26,Asia,Tablet,412,139
+2025-01-26,Africa,Tablet,618,131
+2025-01-26,Africa,Laptop,1101,272
+2025-01-26,Africa,Phone,795,236
+2025-01-27,America,Headphones,152,35
+2025-01-27,Middle East,Monitor,283,61
+2025-01-27,America,Headphones,156,15
+2025-01-27,Middle East,Headphones,119,32
+2025-01-27,Europe,Laptop,1230,254
+2025-01-27,Asia,Phone,802,195
+2025-01-27,Middle East,Phone,735,121
+2025-01-27,Asia,Monitor,308,46
+2025-01-27,Asia,Headphones,159,16
+2025-01-28,Africa,Tablet,692,175
+2025-01-28,Middle East,Monitor,311,89
+2025-01-28,Asia,Tablet,749,217
+2025-01-28,Middle East,Tablet,434,56
+2025-01-28,Asia,Tablet,543,120
+2025-01-28,America,Laptop,1293,218
+2025-01-28,America,Tablet,616,102
+2025-01-28,Europe,Monitor,272,33
+2025-01-28,America,Phone,689,86
+2025-01-28,America,Headphones,128,37
+2025-01-28,Asia,Monitor,257,103
+2025-01-28,Africa,Monitor,322,75
+2025-01-28,Asia,Laptop,1045,281
+2025-01-28,America,Tablet,548,125
+2025-01-28,America,Tablet,830,177
+2025-01-28,America,Tablet,703,120
+2025-01-29,Africa,Phone,795,273
+2025-01-29,Asia,Laptop,1087,377
+2025-01-29,Europe,Monitor,331,59
+2025-01-29,Asia,Phone,875,252
+2025-01-29,Middle East,Laptop,1311,144
+2025-01-29,Europe,Monitor,267,54
+2025-01-29,Asia,Headphones,148,38
+2025-01-29,Middle East,Headphones,153,19
+2025-01-30,America,Laptop,1268,333
+2025-01-30,Asia,Headphones,162,47
+2025-01-30,Europe,Laptop,1350,340
+2025-01-30,Middle East,Headphones,148,15
+2025-01-30,Europe,Monitor,319,74
+2025-01-30,Europe,Phone,832,108
+2025-01-30,America,Monitor,251,73
+2025-01-30,Asia,Laptop,1192,319
+2025-01-30,America,Laptop,1205,267
+2025-01-30,Africa,Headphones,171,31
+2025-01-30,Africa,Monitor,304,57
+2025-01-30,Africa,Phone,747,148
+2025-01-30,Africa,Headphones,154,28
+2025-01-31,Middle East,Tablet,713,112
+2025-01-31,Africa,Headphones,145,27
+2025-01-31,Asia,Monitor,365,85
+2025-01-31,Africa,Laptop,1385,160
+2025-01-31,Africa,Laptop,1248,352
+2025-01-31,America,Phone,809,238
+2025-01-31,Asia,Laptop,1106,352
+2025-01-31,America,Phone,1075,209
+2025-01-31,America,Monitor,279,89
+2025-01-31,Europe,Phone,989,181
+2025-01-31,Europe,Headphones,140,28
+2025-01-31,Middle East,Monitor,239,37
+2025-01-31,Middle East,Tablet,509,84
+2025-01-31,Europe,Phone,795,187
+2025-01-31,Asia,Tablet,739,110
+2025-02-01,Middle East,Laptop,1377,282
+2025-02-01,America,Tablet,595,159
+2025-02-01,Africa,Phone,665,164
+2025-02-01,Middle East,Laptop,1229,312
+2025-02-01,Africa,Phone,834,326
+2025-02-01,America,Tablet,542,99
+2025-02-01,America,Laptop,1087,196
+2025-02-01,Europe,Phone,723,219
+2025-02-01,Asia,Monitor,363,65
+2025-02-01,Africa,Tablet,525,132
+2025-02-01,Middle East,Laptop,1100,290
+2025-02-01,Middle East,Tablet,618,70
+2025-02-01,Middle East,Tablet,739,255
+2025-02-01,Africa,Monitor,272,52
+2025-02-01,Middle East,Headphones,156,37
+2025-02-01,Europe,Monitor,329,118
+2025-02-01,Europe,Headphones,146,23
+2025-02-01,Asia,Monitor,237,40
+2025-02-01,Asia,Laptop,1194,412
+2025-02-02,America,Monitor,276,65
+2025-02-02,Africa,Laptop,1197,362
+2025-02-02,Asia,Monitor,413,75
+2025-02-02,Europe,Phone,741,217
+2025-02-02,Middle East,Monitor,330,115
+2025-02-02,Middle East,Tablet,652,127
+2025-02-02,America,Monitor,326,97
+2025-02-02,Middle East,Headphones,168,42
+2025-02-02,Europe,Headphones,174,52
+2025-02-03,Middle East,Tablet,724,192
+2025-02-03,Asia,Laptop,1169,269
+2025-02-03,America,Tablet,708,115
+2025-02-03,Middle East,Headphones,158,30
+2025-02-03,Asia,Headphones,150,46
+2025-02-03,Africa,Laptop,1234,275
+2025-02-03,Middle East,Laptop,955,259
+2025-02-03,Asia,Tablet,658,244
+2025-02-03,Asia,Laptop,1144,269
+2025-02-03,Middle East,Monitor,311,102
+2025-02-03,Europe,Monitor,295,70
+2025-02-03,Middle East,Headphones,163,37
+2025-02-03,Europe,Phone,746,174
+2025-02-04,Asia,Monitor,348,51
+2025-02-04,Middle East,Headphones,152,25
+2025-02-04,Europe,Phone,943,106
+2025-02-04,Asia,Monitor,274,67
+2025-02-04,America,Tablet,740,159
+2025-02-04,Middle East,Headphones,137,48
+2025-02-04,Europe,Laptop,939,62
+2025-02-04,Africa,Phone,852,157
+2025-02-04,America,Tablet,508,136
+2025-02-04,Africa,Laptop,1243,224
+2025-02-04,Africa,Headphones,121,34
+2025-02-04,Europe,Phone,878,187
+2025-02-04,Europe,Headphones,191,27
+2025-02-04,Europe,Phone,616,105
+2025-02-04,Middle East,Tablet,595,141
+2025-02-04,Africa,Tablet,578,141
+2025-02-05,Middle East,Headphones,121,38
+2025-02-05,America,Headphones,148,44
+2025-02-05,Africa,Phone,841,211
+2025-02-05,Middle East,Phone,868,218
+2025-02-05,Africa,Monitor,328,102
+2025-02-05,America,Laptop,1235,332
+2025-02-05,Asia,Headphones,147,47
+2025-02-05,Asia,Monitor,269,93
+2025-02-05,Asia,Laptop,1192,142
+2025-02-05,Asia,Tablet,611,105
+2025-02-05,Africa,Monitor,337,58
+2025-02-05,Middle East,Phone,746,65
+2025-02-05,Middle East,Monitor,279,14
+2025-02-05,Middle East,Tablet,457,124
+2025-02-06,Africa,Monitor,335,83
+2025-02-06,Middle East,Headphones,128,27
+2025-02-06,Asia,Phone,799,110
+2025-02-06,America,Monitor,367,103
+2025-02-06,Middle East,Phone,773,171
+2025-02-06,Middle East,Laptop,1237,95
+2025-02-06,Asia,Headphones,144,24
+2025-02-06,Middle East,Headphones,127,25
+2025-02-06,America,Headphones,190,50
+2025-02-06,Europe,Phone,731,190
+2025-02-06,Africa,Monitor,362,103
+2025-02-06,Asia,Laptop,1210,211
+2025-02-06,Middle East,Laptop,1325,327
+2025-02-07,Middle East,Laptop,1361,359
+2025-02-07,America,Headphones,173,31
+2025-02-07,America,Laptop,1437,336
+2025-02-07,Middle East,Tablet,786,135
+2025-02-07,Asia,Monitor,378,88
+2025-02-07,Middle East,Laptop,1082,201
+2025-02-07,Asia,Monitor,285,71
+2025-02-07,Middle East,Tablet,647,116
+2025-02-07,Middle East,Monitor,298,110
+2025-02-07,Europe,Monitor,377,94
+2025-02-07,Europe,Phone,804,183
+2025-02-07,Asia,Phone,873,129
+2025-02-07,Europe,Headphones,144,14
+2025-02-07,Europe,Laptop,1271,337
+2025-02-07,Middle East,Phone,742,244
+2025-02-07,Asia,Laptop,979,115
+2025-02-08,Asia,Laptop,1240,363
+2025-02-08,Asia,Tablet,751,141
+2025-02-08,Asia,Headphones,174,37
+2025-02-08,America,Phone,779,219
+2025-02-08,Africa,Headphones,164,17
+2025-02-08,Africa,Phone,977,309
+2025-02-08,America,Phone,724,179
+2025-02-08,Europe,Monitor,322,76
+2025-02-09,Africa,Phone,733,126
+2025-02-09,Middle East,Monitor,298,90
+2025-02-09,America,Phone,865,167
+2025-02-09,Middle East,Tablet,669,33
+2025-02-09,Middle East,Tablet,703,69
+2025-02-09,Europe,Headphones,141,19
+2025-02-09,Asia,Monitor,241,72
+2025-02-09,America,Laptop,1115,272
+2025-02-09,Middle East,Tablet,595,150
+2025-02-09,Africa,Tablet,606,78
+2025-02-09,Middle East,Tablet,689,127
+2025-02-09,Middle East,Tablet,459,87
+2025-02-09,America,Headphones,183,51
+2025-02-09,Middle East,Laptop,1137,222
+2025-02-10,Middle East,Monitor,285,104
+2025-02-10,Asia,Monitor,317,79
+2025-02-10,Asia,Tablet,692,163
+2025-02-10,Europe,Headphones,144,29
+2025-02-10,Asia,Laptop,1187,258
+2025-02-10,Africa,Laptop,1330,297
+2025-02-10,Africa,Headphones,166,35
+2025-02-10,Asia,Phone,809,64
+2025-02-10,Africa,Tablet,682,166
+2025-02-10,America,Phone,919,45
+2025-02-10,Africa,Tablet,787,165
+2025-02-11,America,Laptop,1399,205
+2025-02-11,Europe,Tablet,655,95
+2025-02-11,Middle East,Laptop,1087,384
+2025-02-11,Africa,Tablet,582,136
+2025-02-11,America,Laptop,1356,345
+2025-02-11,Asia,Tablet,613,150
+2025-02-11,Middle East,Phone,1088,234
+2025-02-11,America,Phone,824,241
+2025-02-11,Africa,Tablet,699,211
+2025-02-11,Africa,Monitor,328,45
+2025-02-11,Asia,Phone,996,139
+2025-02-11,Asia,Headphones,156,26
+2025-02-11,Asia,Tablet,594,144
+2025-02-11,Europe,Headphones,157,39
+2025-02-11,Europe,Phone,993,249
+2025-02-11,America,Headphones,144,41
+2025-02-11,Africa,Tablet,707,94
+2025-02-11,Europe,Headphones,163,43
+2025-02-12,Asia,Monitor,286,90
+2025-02-12,Europe,Headphones,146,33
+2025-02-12,Asia,Tablet,584,129
+2025-02-12,Africa,Headphones,125,14
+2025-02-12,Asia,Laptop,1487,238
+2025-02-12,America,Headphones,127,8
+2025-02-12,Europe,Monitor,271,34
+2025-02-12,Africa,Tablet,747,217
+2025-02-13,America,Laptop,1076,406
+2025-02-13,Middle East,Tablet,688,135
+2025-02-13,Middle East,Laptop,750,285
+2025-02-13,America,Laptop,949,99
+2025-02-13,Europe,Tablet,692,270
+2025-02-13,Middle East,Laptop,1449,375
+2025-02-13,Europe,Phone,871,243
+2025-02-13,Africa,Phone,891,213
+2025-02-13,Middle East,Headphones,152,32
+2025-02-13,Asia,Monitor,266,53
+2025-02-13,Middle East,Monitor,223,47
+2025-02-13,America,Headphones,127,18
+2025-02-13,Europe,Headphones,154,48
+2025-02-13,Africa,Headphones,170,18
+2025-02-13,Asia,Laptop,1021,291
+2025-02-13,Asia,Phone,682,139
+2025-02-13,Middle East,Headphones,162,24
+2025-02-14,Asia,Laptop,1218,154
+2025-02-14,Asia,Monitor,272,65
+2025-02-14,Asia,Laptop,913,229
+2025-02-14,Middle East,Tablet,598,154
+2025-02-14,America,Laptop,1240,391
+2025-02-14,Middle East,Laptop,1222,232
+2025-02-14,America,Monitor,305,78
+2025-02-14,Europe,Laptop,1208,269
+2025-02-14,Asia,Phone,715,124
+2025-02-14,America,Monitor,236,80
+2025-02-14,America,Laptop,976,167
+2025-02-15,Africa,Phone,713,201
+2025-02-15,Africa,Phone,764,234
+2025-02-15,America,Tablet,539,129
+2025-02-15,America,Monitor,262,96
+2025-02-15,Europe,Tablet,493,119
+2025-02-15,America,Phone,876,218
+2025-02-15,Africa,Tablet,583,122
+2025-02-15,America,Laptop,1207,253
+2025-02-15,Europe,Phone,915,342
+2025-02-15,Europe,Tablet,549,68
+2025-02-15,America,Monitor,296,118
+2025-02-15,Asia,Laptop,1055,353
+2025-02-15,America,Tablet,750,135
+2025-02-15,Europe,Phone,868,289
+2025-02-15,Middle East,Monitor,282,58
+2025-02-15,Europe,Laptop,1095,163
+2025-02-15,Middle East,Headphones,135,18
+2025-02-15,Asia,Monitor,301,49
+2025-02-15,Africa,Laptop,1242,137
+2025-02-15,Middle East,Monitor,314,87
+2025-02-16,Africa,Laptop,841,207
+2025-02-16,Africa,Tablet,710,96
+2025-02-16,Middle East,Laptop,1501,374
+2025-02-16,Europe,Headphones,134,28
+2025-02-16,Middle East,Headphones,162,36
+2025-02-16,Europe,Headphones,162,25
+2025-02-16,Middle East,Laptop,1230,148
+2025-02-16,Europe,Tablet,589,92
+2025-02-16,Africa,Phone,711,217
+2025-02-16,Europe,Phone,930,244
+2025-02-16,Asia,Monitor,250,49
+2025-02-17,Africa,Monitor,354,81
+2025-02-17,Asia,Headphones,202,50
+2025-02-17,Africa,Monitor,308,61
+2025-02-17,Asia,Headphones,153,32
+2025-02-17,Africa,Monitor,331,94
+2025-02-17,Middle East,Laptop,1058,134
+2025-02-17,Europe,Monitor,217,55
+2025-02-17,America,Headphones,125,8
+2025-02-17,Middle East,Phone,846,333
+2025-02-17,Middle East,Tablet,599,166
+2025-02-17,Middle East,Headphones,151,32
+2025-02-17,Middle East,Laptop,1365,272
+2025-02-17,Asia,Headphones,156,37
+2025-02-17,Asia,Tablet,539,156
+2025-02-17,Asia,Phone,779,130
+2025-02-17,Middle East,Laptop,1296,203
+2025-02-17,Europe,Laptop,1205,264
+2025-02-17,Europe,Headphones,174,44
+2025-02-18,Asia,Phone,796,220
+2025-02-18,Africa,Laptop,1450,375
+2025-02-18,Africa,Monitor,300,38
+2025-02-18,Africa,Tablet,504,100
+2025-02-18,Europe,Headphones,136,28
+2025-02-18,Asia,Headphones,151,38
+2025-02-18,Europe,Tablet,593,150
+2025-02-18,Africa,Tablet,605,49
+2025-02-18,Asia,Laptop,1030,216
+2025-02-19,Africa,Phone,654,171
+2025-02-19,America,Headphones,184,56
+2025-02-19,America,Laptop,1161,376
+2025-02-19,Asia,Monitor,306,60
+2025-02-19,Asia,Laptop,1089,216
+2025-02-19,Asia,Monitor,282,65
+2025-02-19,America,Headphones,153,33
+2025-02-19,Africa,Monitor,319,96
+2025-02-19,Africa,Monitor,342,39
+2025-02-19,Europe,Monitor,185,52
+2025-02-19,Asia,Laptop,953,194
+2025-02-19,America,Tablet,494,46
+2025-02-19,Asia,Tablet,648,176
+2025-02-19,Asia,Laptop,1096,54
+2025-02-19,America,Phone,734,181
+2025-02-19,Africa,Headphones,116,27
+2025-02-19,Europe,Phone,798,207
+2025-02-20,Europe,Laptop,1221,185
+2025-02-20,Africa,Phone,943,196
+2025-02-20,Middle East,Headphones,149,23
+2025-02-20,Middle East,Tablet,560,88
+2025-02-20,America,Tablet,584,198
+2025-02-20,Asia,Tablet,476,50
+2025-02-20,Africa,Monitor,366,75
+2025-02-20,Europe,Laptop,1079,315
+2025-02-20,America,Phone,727,252
+2025-02-20,Africa,Laptop,1322,245
+2025-02-20,Europe,Tablet,794,141
+2025-02-20,Middle East,Headphones,166,39
+2025-02-20,Middle East,Monitor,358,117
+2025-02-20,Middle East,Headphones,150,25
+2025-02-20,Asia,Phone,855,147
+2025-02-20,Africa,Laptop,1562,358
+2025-02-20,Asia,Headphones,141,32
+2025-02-20,Europe,Tablet,478,72
+2025-02-20,Africa,Headphones,177,30
+2025-02-21,Asia,Laptop,1011,260
+2025-02-21,America,Headphones,176,47
+2025-02-21,Africa,Laptop,1379,230
+2025-02-21,Europe,Phone,629,204
+2025-02-21,Asia,Phone,761,154
+2025-02-21,America,Tablet,719,186
+2025-02-21,Asia,Tablet,641,238
+2025-02-21,Europe,Laptop,1084,308
+2025-02-21,Middle East,Headphones,151,36
+2025-02-21,America,Phone,983,251
+2025-02-21,Middle East,Monitor,324,95
+2025-02-21,America,Monitor,283,45
+2025-02-21,Africa,Tablet,505,41
+2025-02-21,Europe,Headphones,196,27
+2025-02-21,Europe,Headphones,145,29
+2025-02-21,Europe,Headphones,156,43
+2025-02-22,Asia,Monitor,338,60
+2025-02-22,Middle East,Monitor,292,70
+2025-02-22,Middle East,Headphones,144,47
+2025-02-22,Asia,Laptop,1288,349
+2025-02-22,Middle East,Laptop,1319,398
+2025-02-22,Asia,Phone,821,106
+2025-02-22,Africa,Headphones,158,27
+2025-02-22,Asia,Laptop,1104,288
+2025-02-22,Middle East,Laptop,1422,314
+2025-02-23,Middle East,Monitor,313,106
+2025-02-23,Middle East,Monitor,310,124
+2025-02-23,Europe,Headphones,162,15
+2025-02-23,Asia,Tablet,667,164
+2025-02-23,America,Tablet,716,191
+2025-02-23,America,Laptop,1175,157
+2025-02-23,Africa,Laptop,1162,186
+2025-02-23,Africa,Monitor,273,71
+2025-02-23,America,Tablet,750,185
+2025-02-23,Asia,Phone,656,164
+2025-02-23,America,Laptop,1415,250
+2025-02-24,Asia,Phone,783,173
+2025-02-24,America,Monitor,264,70
+2025-02-24,America,Laptop,1178,293
+2025-02-24,America,Headphones,130,24
+2025-02-24,Middle East,Monitor,332,64
+2025-02-24,Africa,Headphones,188,36
+2025-02-24,Africa,Monitor,310,88
+2025-02-24,Asia,Tablet,472,45
+2025-02-24,America,Headphones,115,35
+2025-02-24,Europe,Headphones,137,54
+2025-02-25,Asia,Tablet,549,127
+2025-02-25,Africa,Laptop,1477,532
+2025-02-25,Asia,Monitor,392,119
+2025-02-25,Europe,Tablet,692,180
+2025-02-25,Middle East,Headphones,167,30
+2025-02-25,Europe,Laptop,1052,231
+2025-02-25,Asia,Tablet,584,109
+2025-02-25,Europe,Laptop,1325,380
+2025-02-25,Africa,Monitor,303,97
+2025-02-25,Africa,Headphones,124,25
+2025-02-25,Middle East,Monitor,267,23
+2025-02-25,Africa,Laptop,1185,250
+2025-02-25,Middle East,Monitor,368,97
+2025-02-25,America,Tablet,507,177
+2025-02-25,Africa,Headphones,177,46
+2025-02-26,America,Laptop,1159,177
+2025-02-26,Middle East,Laptop,1133,335
+2025-02-26,Asia,Laptop,1539,504
+2025-02-26,Africa,Phone,741,104
+2025-02-26,Europe,Phone,816,78
+2025-02-26,Middle East,Headphones,157,32
+2025-02-26,Africa,Monitor,279,30
+2025-02-26,Africa,Phone,861,157
+2025-02-26,Asia,Tablet,494,24
+2025-02-26,Asia,Headphones,149,51
+2025-02-26,Middle East,Tablet,749,140
+2025-02-26,Africa,Laptop,1091,275
+2025-02-26,Asia,Laptop,1020,245
+2025-02-26,Asia,Laptop,1337,408
+2025-02-26,Africa,Headphones,147,30
+2025-02-26,Asia,Tablet,520,84
+2025-02-27,Africa,Phone,772,189
+2025-02-27,Asia,Laptop,1364,223
+2025-02-27,Africa,Phone,979,196
+2025-02-27,Asia,Tablet,598,100
+2025-02-27,Middle East,Phone,509,143
+2025-02-27,Africa,Laptop,1332,266
+2025-02-27,Asia,Monitor,303,77
+2025-02-27,Middle East,Tablet,459,83
+2025-02-27,America,Monitor,335,44
+2025-02-27,Europe,Headphones,156,19
+2025-02-27,Africa,Tablet,641,139
+2025-02-27,Europe,Tablet,454,136
+2025-02-27,Asia,Phone,711,116
+2025-02-27,America,Tablet,618,185
+2025-02-27,Middle East,Phone,678,152
+2025-02-27,America,Phone,851,228
+2025-02-27,America,Laptop,1231,239
+2025-02-27,Asia,Laptop,1051,237
+2025-02-27,Africa,Monitor,251,12
+2025-02-28,Africa,Laptop,1278,362
+2025-02-28,Asia,Monitor,193,28
+2025-02-28,America,Monitor,327,119
+2025-02-28,Middle East,Phone,802,135
+2025-02-28,America,Phone,778,246
+2025-02-28,Africa,Phone,722,118
+2025-02-28,Middle East,Laptop,1113,170
+2025-02-28,Middle East,Tablet,611,203
+2025-02-28,America,Headphones,157,31
+2025-02-28,Africa,Tablet,573,63
+2025-02-28,Middle East,Phone,905,194
+2025-02-28,Africa,Phone,778,345
+2025-02-28,Asia,Headphones,156,26
+2025-02-28,America,Tablet,561,168
+2025-02-28,Africa,Headphones,152,18
+2025-02-28,Middle East,Tablet,682,118
+2025-02-28,Middle East,Monitor,384,113
+2025-02-28,Africa,Headphones,139,43
+2025-02-28,America,Phone,808,225
+2025-03-01,Africa,Phone,858,137
+2025-03-01,Asia,Laptop,1084,316
+2025-03-01,Middle East,Tablet,569,109
+2025-03-01,Africa,Laptop,1028,256
+2025-03-01,Africa,Laptop,1571,228
+2025-03-01,Asia,Laptop,1204,383
+2025-03-01,America,Tablet,592,148
+2025-03-01,Middle East,Monitor,252,62
+2025-03-01,America,Headphones,145,41
+2025-03-01,Europe,Phone,942,377
+2025-03-01,Middle East,Tablet,652,158
+2025-03-01,Europe,Headphones,154,30
+2025-03-01,Europe,Headphones,157,31
+2025-03-01,Africa,Tablet,615,192
+2025-03-01,America,Headphones,127,38
+2025-03-01,Europe,Tablet,718,152
+2025-03-01,America,Laptop,818,145
+2025-03-01,Asia,Laptop,1433,312
+2025-03-01,Asia,Phone,680,125
+2025-03-01,America,Laptop,1351,348
+2025-03-02,Middle East,Phone,771,149
+2025-03-02,Middle East,Headphones,141,21
+2025-03-02,Africa,Laptop,1490,294
+2025-03-02,Europe,Laptop,1419,463
+2025-03-02,Asia,Phone,919,174
+2025-03-02,America,Monitor,318,69
+2025-03-02,Africa,Monitor,259,62
+2025-03-02,Middle East,Laptop,987,299
+2025-03-02,Asia,Phone,744,174
+2025-03-02,Asia,Laptop,1250,252
+2025-03-02,Europe,Phone,870,162
+2025-03-02,Middle East,Monitor,339,42
+2025-03-03,Europe,Laptop,1222,434
+2025-03-03,Middle East,Monitor,254,43
+2025-03-03,Africa,Laptop,1292,300
+2025-03-03,Africa,Monitor,315,80
+2025-03-03,America,Phone,876,260
+2025-03-03,Asia,Headphones,159,32
+2025-03-03,Europe,Monitor,330,116
+2025-03-03,Asia,Phone,784,118
+2025-03-03,Africa,Headphones,174,36
+2025-03-03,America,Laptop,808,225
+2025-03-03,Africa,Tablet,551,117
+2025-03-03,Europe,Monitor,314,73
+2025-03-03,Africa,Monitor,331,62
+2025-03-03,Africa,Monitor,323,65
+2025-03-03,Europe,Headphones,166,43
+2025-03-04,Europe,Headphones,128,37
+2025-03-04,Asia,Tablet,551,152
+2025-03-04,Europe,Tablet,633,220
+2025-03-04,Europe,Tablet,579,113
+2025-03-04,America,Laptop,1196,237
+2025-03-04,Africa,Tablet,671,71
+2025-03-04,America,Laptop,1010,146
+2025-03-04,Asia,Monitor,342,116
+2025-03-04,Asia,Phone,787,163
+2025-03-04,Middle East,Headphones,151,45
+2025-03-04,America,Phone,688,162
+2025-03-04,Europe,Headphones,171,43
+2025-03-04,Europe,Tablet,617,178
+2025-03-04,America,Laptop,713,190
+2025-03-04,America,Laptop,1082,99
+2025-03-05,Asia,Monitor,323,102
+2025-03-05,Middle East,Monitor,293,84
+2025-03-05,Middle East,Tablet,745,232
+2025-03-05,Europe,Phone,996,270
+2025-03-05,Asia,Tablet,606,65
+2025-03-05,Europe,Tablet,577,92
+2025-03-05,Asia,Laptop,1590,330
+2025-03-05,Asia,Headphones,152,39
+2025-03-05,Middle East,Headphones,150,50
+2025-03-05,Middle East,Tablet,543,126
+2025-03-05,America,Headphones,133,16
+2025-03-05,Middle East,Tablet,544,118
+2025-03-05,Africa,Tablet,561,96
+2025-03-06,Europe,Headphones,118,25
+2025-03-06,Europe,Headphones,116,31
+2025-03-06,Africa,Phone,809,95
+2025-03-06,Africa,Tablet,572,95
+2025-03-06,Asia,Laptop,1257,394
+2025-03-06,Europe,Tablet,431,98
+2025-03-06,Asia,Tablet,585,156
+2025-03-06,Middle East,Monitor,309,51
+2025-03-06,Middle East,Phone,761,125
+2025-03-06,Middle East,Tablet,696,154
+2025-03-06,Middle East,Laptop,1542,332
+2025-03-06,Asia,Monitor,268,30
+2025-03-06,Middle East,Tablet,437,47
+2025-03-06,Europe,Laptop,1248,319
+2025-03-06,Middle East,Tablet,457,129
+2025-03-06,Africa,Phone,742,170
+2025-03-06,Europe,Phone,993,280
+2025-03-06,Africa,Headphones,143,22
+2025-03-06,Europe,Phone,541,91
+2025-03-06,Europe,Phone,774,116
+2025-03-07,Asia,Tablet,588,132
+2025-03-07,Middle East,Monitor,289,50
+2025-03-07,Europe,Monitor,307,77
+2025-03-07,America,Headphones,125,39
+2025-03-07,Asia,Tablet,591,130
+2025-03-07,Middle East,Laptop,1327,313
+2025-03-07,Africa,Phone,914,219
+2025-03-07,Africa,Tablet,544,133
+2025-03-07,Middle East,Tablet,497,113
+2025-03-07,Asia,Phone,796,163
+2025-03-07,Europe,Laptop,1176,103
+2025-03-07,America,Headphones,137,31
+2025-03-07,Africa,Headphones,153,22
+2025-03-07,Africa,Laptop,1427,227
+2025-03-07,Asia,Tablet,687,171
+2025-03-07,Middle East,Phone,722,248
+2025-03-07,Africa,Tablet,492,139
+2025-03-07,Middle East,Phone,920,159
+2025-03-07,Europe,Phone,967,195
+2025-03-07,Europe,Headphones,156,37
+2025-03-08,Middle East,Laptop,1175,325
+2025-03-08,Asia,Tablet,671,65
+2025-03-08,Europe,Monitor,358,37
+2025-03-08,Africa,Tablet,692,206
+2025-03-08,Asia,Phone,669,127
+2025-03-08,America,Tablet,500,102
+2025-03-08,Africa,Phone,763,209
+2025-03-08,Europe,Phone,957,304
+2025-03-08,America,Phone,732,150
+2025-03-08,Middle East,Laptop,896,146
+2025-03-09,Africa,Monitor,343,114
+2025-03-09,Asia,Headphones,122,21
+2025-03-09,Africa,Phone,796,190
+2025-03-09,Africa,Laptop,1054,263
+2025-03-09,Europe,Tablet,557,121
+2025-03-09,Middle East,Headphones,162,35
+2025-03-09,Africa,Headphones,140,29
+2025-03-09,Middle East,Monitor,296,57
+2025-03-09,Europe,Phone,768,254
+2025-03-09,Asia,Laptop,1300,259
+2025-03-09,Middle East,Headphones,165,32
+2025-03-09,Africa,Tablet,705,173
+2025-03-09,America,Monitor,295,74
+2025-03-10,Africa,Phone,611,86
+2025-03-10,America,Headphones,123,28
+2025-03-10,Africa,Laptop,1511,568
+2025-03-10,Europe,Monitor,328,83
+2025-03-10,America,Tablet,437,79
+2025-03-10,America,Phone,705,124
+2025-03-10,Asia,Phone,779,145
+2025-03-10,Asia,Monitor,210,57
+2025-03-10,Asia,Laptop,1006,238
+2025-03-10,Asia,Phone,1048,163
+2025-03-10,Africa,Tablet,372,74
+2025-03-10,America,Tablet,699,249
+2025-03-10,Africa,Monitor,244,62
+2025-03-10,Europe,Monitor,279,59
+2025-03-10,America,Monitor,418,47
+2025-03-10,Africa,Phone,830,209
+2025-03-10,America,Monitor,348,78
+2025-03-10,Africa,Tablet,627,120
+2025-03-11,Europe,Laptop,1248,244
+2025-03-11,Europe,Laptop,1311,254
+2025-03-11,Africa,Tablet,633,137
+2025-03-11,America,Monitor,350,75
+2025-03-11,Middle East,Monitor,220,67
+2025-03-11,Europe,Headphones,129,22
+2025-03-11,Africa,Tablet,546,172
+2025-03-11,Asia,Headphones,101,44
+2025-03-11,America,Headphones,173,40
+2025-03-11,Asia,Headphones,148,35
+2025-03-11,Europe,Laptop,1293,342
+2025-03-11,America,Headphones,162,36
+2025-03-11,Middle East,Headphones,145,30
+2025-03-11,Middle East,Phone,776,232
+2025-03-11,Asia,Monitor,326,16
+2025-03-11,America,Tablet,659,153
+2025-03-11,Asia,Tablet,598,115
+2025-03-12,America,Tablet,701,200
+2025-03-12,Africa,Monitor,265,65
+2025-03-12,Europe,Tablet,512,63
+2025-03-12,America,Headphones,135,37
+2025-03-12,Europe,Tablet,685,175
+2025-03-12,Middle East,Phone,887,227
+2025-03-12,America,Laptop,1084,271
+2025-03-12,Europe,Tablet,672,183
+2025-03-12,Middle East,Monitor,353,95
+2025-03-12,Middle East,Phone,842,248
+2025-03-12,America,Tablet,597,94
+2025-03-12,Africa,Tablet,585,98
+2025-03-12,America,Phone,718,150
+2025-03-12,Middle East,Monitor,264,52
+2025-03-13,Middle East,Tablet,429,100
+2025-03-13,Middle East,Laptop,1200,195
+2025-03-13,Europe,Headphones,164,46
+2025-03-13,Africa,Headphones,113,18
+2025-03-13,America,Phone,707,109
+2025-03-13,Africa,Tablet,674,139
+2025-03-13,Europe,Laptop,1152,91
+2025-03-13,Asia,Headphones,164,21
+2025-03-13,Africa,Headphones,151,36
+2025-03-13,Asia,Monitor,361,46
+2025-03-13,Europe,Laptop,656,152
+2025-03-13,Middle East,Phone,1016,311
+2025-03-13,Asia,Tablet,618,114
+2025-03-13,Middle East,Tablet,672,102
+2025-03-13,Europe,Headphones,160,40
+2025-03-14,Africa,Monitor,347,143
+2025-03-14,America,Tablet,635,117
+2025-03-14,Africa,Tablet,597,57
+2025-03-14,Europe,Headphones,134,25
+2025-03-14,Africa,Headphones,138,31
+2025-03-14,Africa,Tablet,525,156
+2025-03-14,Africa,Monitor,300,65
+2025-03-14,Europe,Phone,760,175
+2025-03-15,Middle East,Tablet,674,107
+2025-03-15,Asia,Monitor,270,53
+2025-03-15,Asia,Phone,638,103
+2025-03-15,America,Monitor,278,78
+2025-03-15,Africa,Headphones,155,36
+2025-03-15,Africa,Laptop,1353,284
+2025-03-15,Europe,Laptop,1270,270
+2025-03-15,America,Tablet,623,111
+2025-03-15,Middle East,Monitor,190,40
+2025-03-16,America,Monitor,364,103
+2025-03-16,Africa,Phone,915,280
+2025-03-16,Asia,Monitor,303,70
+2025-03-16,Asia,Phone,725,143
+2025-03-16,Middle East,Monitor,327,99
+2025-03-16,Asia,Monitor,293,55
+2025-03-16,Asia,Monitor,300,78
+2025-03-16,Africa,Monitor,235,13
+2025-03-16,Middle East,Monitor,275,37
+2025-03-16,Asia,Headphones,138,28
+2025-03-16,Europe,Tablet,559,179
+2025-03-16,Asia,Laptop,1258,303
+2025-03-16,Middle East,Monitor,327,45
+2025-03-16,Asia,Laptop,1387,297
+2025-03-16,Africa,Headphones,165,23
+2025-03-17,Africa,Monitor,230,63
+2025-03-17,America,Laptop,1267,198
+2025-03-17,Africa,Headphones,130,38
+2025-03-17,America,Monitor,246,82
+2025-03-17,Africa,Headphones,129,34
+2025-03-17,America,Phone,760,199
+2025-03-17,Europe,Monitor,275,57
+2025-03-17,Europe,Phone,804,120
+2025-03-17,Europe,Headphones,166,30
+2025-03-17,Asia,Headphones,144,21
+2025-03-17,America,Headphones,92,19
+2025-03-17,America,Headphones,204,56
+2025-03-18,Africa,Headphones,149,30
+2025-03-18,Europe,Phone,802,207
+2025-03-18,Africa,Phone,658,196
+2025-03-18,Africa,Tablet,664,179
+2025-03-18,Middle East,Monitor,319,70
+2025-03-18,Middle East,Tablet,660,172
+2025-03-18,America,Headphones,142,25
+2025-03-18,Africa,Tablet,609,200
+2025-03-18,Africa,Tablet,488,57
+2025-03-18,Asia,Monitor,307,68
+2025-03-18,Middle East,Phone,820,194
+2025-03-18,America,Tablet,579,187
+2025-03-18,Africa,Tablet,455,73
+2025-03-18,America,Tablet,590,61
+2025-03-18,Asia,Phone,778,261
+2025-03-18,Middle East,Tablet,601,141
+2025-03-19,Asia,Monitor,243,42
+2025-03-19,Asia,Tablet,566,111
+2025-03-19,Europe,Monitor,357,92
+2025-03-19,Africa,Headphones,124,29
+2025-03-19,Middle East,Tablet,644,193
+2025-03-19,America,Tablet,742,110
+2025-03-19,Europe,Tablet,527,69
+2025-03-19,Europe,Tablet,578,146
+2025-03-19,Middle East,Tablet,688,147
+2025-03-19,Middle East,Phone,761,175
+2025-03-19,America,Monitor,262,95
+2025-03-19,Asia,Monitor,227,52
+2025-03-19,Asia,Phone,1042,229
+2025-03-19,Europe,Monitor,291,56
+2025-03-19,Africa,Phone,778,245
+2025-03-20,Europe,Monitor,200,65
+2025-03-20,America,Phone,629,126
+2025-03-20,Europe,Laptop,1122,293
+2025-03-20,Middle East,Tablet,456,115
+2025-03-20,Middle East,Laptop,1564,194
+2025-03-20,America,Laptop,1234,214
+2025-03-20,Africa,Phone,851,188
+2025-03-20,Middle East,Headphones,135,34
+2025-03-20,Middle East,Phone,1016,209
+2025-03-20,Asia,Tablet,664,85
+2025-03-20,Asia,Laptop,1027,259
+2025-03-21,Europe,Monitor,366,89
+2025-03-21,America,Monitor,285,62
+2025-03-21,Europe,Phone,649,170
+2025-03-21,Middle East,Phone,905,170
+2025-03-21,Europe,Headphones,139,33
+2025-03-21,Middle East,Phone,747,160
+2025-03-21,Asia,Laptop,1577,319
+2025-03-21,Europe,Tablet,567,99
+2025-03-21,Africa,Monitor,333,69
+2025-03-21,Europe,Tablet,541,169
+2025-03-21,Asia,Headphones,181,32
+2025-03-21,Africa,Monitor,216,62
+2025-03-21,Middle East,Phone,717,197
+2025-03-21,Africa,Headphones,105,29
+2025-03-21,Asia,Phone,654,177
+2025-03-21,Europe,Tablet,601,92
+2025-03-21,America,Headphones,140,37
+2025-03-21,Asia,Phone,812,211
+2025-03-21,Europe,Tablet,777,85
+2025-03-21,Asia,Monitor,372,84
+2025-03-22,America,Phone,692,87
+2025-03-22,Africa,Headphones,145,41
+2025-03-22,Middle East,Monitor,294,95
+2025-03-22,Asia,Laptop,938,205
+2025-03-22,Middle East,Laptop,974,239
+2025-03-22,America,Phone,906,172
+2025-03-22,Middle East,Tablet,365,85
+2025-03-22,America,Laptop,1278,317
+2025-03-22,Asia,Headphones,177,25
+2025-03-22,America,Headphones,165,50
+2025-03-22,Asia,Tablet,439,106
+2025-03-22,Asia,Monitor,277,59
+2025-03-22,Africa,Laptop,1262,234
+2025-03-22,Asia,Tablet,539,119
+2025-03-22,America,Laptop,1004,144
+2025-03-22,Europe,Headphones,165,23
+2025-03-22,Asia,Phone,879,221
+2025-03-22,Middle East,Monitor,222,38
+2025-03-23,Asia,Laptop,1414,213
+2025-03-23,Asia,Tablet,558,140
+2025-03-23,Africa,Phone,894,180
+2025-03-23,America,Phone,728,232
+2025-03-23,Middle East,Phone,1008,290
+2025-03-23,Middle East,Monitor,303,49
+2025-03-23,Asia,Headphones,131,33
+2025-03-23,Africa,Headphones,159,50
+2025-03-23,Africa,Phone,878,100
+2025-03-23,America,Monitor,347,52
+2025-03-23,Europe,Monitor,282,66
+2025-03-23,Middle East,Monitor,389,170
+2025-03-23,Asia,Laptop,1309,271
+2025-03-23,Africa,Laptop,1296,365
+2025-03-23,Europe,Monitor,285,98
+2025-03-23,Africa,Phone,827,210
+2025-03-23,Africa,Monitor,329,82
+2025-03-23,America,Phone,900,159
+2025-03-23,Asia,Monitor,274,39
+2025-03-24,Europe,Phone,852,233
+2025-03-24,Africa,Headphones,160,53
+2025-03-24,Europe,Monitor,299,79
+2025-03-24,Middle East,Laptop,1003,193
+2025-03-24,Middle East,Phone,883,246
+2025-03-24,Africa,Headphones,143,30
+2025-03-24,Middle East,Monitor,231,45
+2025-03-24,Europe,Monitor,340,88
+2025-03-24,Middle East,Tablet,645,144
+2025-03-24,Europe,Headphones,150,26
+2025-03-24,Asia,Laptop,1325,330
+2025-03-24,America,Monitor,322,58
+2025-03-24,Europe,Laptop,812,241
+2025-03-24,Middle East,Tablet,556,88
+2025-03-24,Europe,Monitor,331,63
+2025-03-25,Europe,Headphones,173,45
+2025-03-25,Europe,Tablet,661,82
+2025-03-25,Middle East,Phone,945,225
+2025-03-25,America,Headphones,141,32
+2025-03-25,Asia,Headphones,110,27
+2025-03-25,Middle East,Headphones,126,15
+2025-03-25,Middle East,Laptop,925,275
+2025-03-25,Africa,Phone,724,237
+2025-03-26,Asia,Laptop,1103,110
+2025-03-26,America,Monitor,249,76
+2025-03-26,Middle East,Monitor,292,53
+2025-03-26,America,Phone,819,208
+2025-03-26,Europe,Laptop,1401,450
+2025-03-26,Asia,Headphones,141,17
+2025-03-26,Africa,Headphones,140,33
+2025-03-26,Africa,Headphones,128,19
+2025-03-26,America,Phone,841,182
+2025-03-26,Middle East,Tablet,602,100
+2025-03-26,America,Tablet,579,89
+2025-03-26,America,Laptop,1360,397
+2025-03-26,Europe,Headphones,108,16
+2025-03-26,Africa,Laptop,930,162
+2025-03-26,America,Phone,789,93
+2025-03-26,Europe,Laptop,1034,154
+2025-03-26,Africa,Laptop,1237,278
+2025-03-26,Middle East,Monitor,267,62
+2025-03-27,Europe,Phone,734,147
+2025-03-27,Europe,Headphones,187,58
+2025-03-27,Middle East,Phone,644,179
+2025-03-27,Africa,Phone,897,125
+2025-03-27,Europe,Phone,898,294
+2025-03-27,Africa,Tablet,498,77
+2025-03-27,America,Monitor,345,82
+2025-03-27,Asia,Monitor,324,79
+2025-03-27,Africa,Tablet,635,80
+2025-03-27,America,Tablet,694,209
+2025-03-27,America,Monitor,289,62
+2025-03-27,America,Headphones,115,29
+2025-03-27,Asia,Tablet,651,140
+2025-03-27,Europe,Monitor,350,68
+2025-03-27,Africa,Phone,867,128
+2025-03-27,Middle East,Monitor,298,61
+2025-03-27,Middle East,Laptop,1240,240
+2025-03-27,Asia,Headphones,147,40
+2025-03-28,Africa,Tablet,560,60
+2025-03-28,Middle East,Headphones,189,59
+2025-03-28,America,Tablet,483,129
+2025-03-28,Middle East,Phone,739,176
+2025-03-28,Africa,Headphones,156,31
+2025-03-28,America,Phone,705,121
+2025-03-28,Asia,Phone,690,111
+2025-03-28,Middle East,Laptop,1187,201
+2025-03-28,Africa,Headphones,165,53
+2025-03-28,Middle East,Monitor,273,64
+2025-03-28,Africa,Phone,859,217
+2025-03-28,Middle East,Phone,809,220
+2025-03-28,Asia,Phone,857,114
+2025-03-28,Asia,Laptop,1356,382
+2025-03-28,Middle East,Tablet,531,118
+2025-03-28,Europe,Monitor,330,67
+2025-03-28,America,Laptop,1393,536
+2025-03-28,Asia,Headphones,132,16
+2025-03-28,Africa,Monitor,313,84
+2025-03-28,Europe,Laptop,1158,372
+2025-03-29,Africa,Monitor,239,64
+2025-03-29,America,Headphones,136,46
+2025-03-29,America,Tablet,779,129
+2025-03-29,Asia,Laptop,1101,308
+2025-03-29,America,Phone,753,163
+2025-03-29,Europe,Headphones,150,12
+2025-03-29,America,Monitor,299,51
+2025-03-29,America,Headphones,138,44
+2025-03-29,America,Monitor,243,67
+2025-03-29,Asia,Tablet,574,115
+2025-03-29,Middle East,Headphones,167,40
+2025-03-30,Asia,Tablet,651,187
+2025-03-30,Asia,Tablet,570,100
+2025-03-30,Africa,Headphones,125,20
+2025-03-30,Middle East,Laptop,1730,531
+2025-03-30,Middle East,Tablet,478,60
+2025-03-30,America,Tablet,643,166
+2025-03-30,Asia,Headphones,162,32
+2025-03-30,Europe,Monitor,294,71
+2025-03-30,America,Phone,810,52
+2025-03-30,Europe,Tablet,579,92
+2025-03-30,Africa,Monitor,307,131
+2025-03-30,Africa,Headphones,158,31
+2025-03-30,Asia,Phone,910,230
+2025-03-30,America,Tablet,637,167
+2025-03-30,America,Headphones,196,27
+2025-03-30,Africa,Phone,856,132
+2025-03-31,Africa,Tablet,649,101
+2025-03-31,Asia,Headphones,140,27
+2025-03-31,Middle East,Headphones,171,48
+2025-03-31,America,Tablet,487,109
+2025-03-31,America,Phone,714,94
+2025-03-31,Africa,Headphones,145,28
+2025-03-31,America,Monitor,409,102
+2025-03-31,Europe,Monitor,238,42
+2025-03-31,Europe,Laptop,1383,506
+2025-03-31,Europe,Laptop,914,80
+2025-03-31,Middle East,Phone,1024,253
+2025-03-31,America,Laptop,1043,268
+2025-03-31,America,Laptop,725,159
+2025-03-31,America,Monitor,314,89
+2025-03-31,Middle East,Tablet,508,114
+2025-04-01,Africa,Monitor,258,61
+2025-04-01,Middle East,Headphones,129,24
+2025-04-01,Europe,Laptop,1020,270
+2025-04-01,Africa,Monitor,338,68
+2025-04-01,Middle East,Laptop,1206,143
+2025-04-01,Europe,Monitor,286,61
+2025-04-01,Asia,Monitor,417,59
+2025-04-01,Asia,Laptop,1463,423
+2025-04-02,Middle East,Phone,833,285
+2025-04-02,Europe,Laptop,1266,313
+2025-04-02,Africa,Phone,793,242
+2025-04-02,America,Phone,931,164
+2025-04-02,Africa,Monitor,240,49
+2025-04-02,Asia,Tablet,527,113
+2025-04-02,Asia,Headphones,177,33
+2025-04-02,Europe,Tablet,596,133
+2025-04-02,Middle East,Headphones,169,10
+2025-04-02,Africa,Phone,727,170
+2025-04-02,America,Tablet,708,131
+2025-04-02,Europe,Laptop,862,227
+2025-04-02,Europe,Headphones,135,18
+2025-04-02,Middle East,Headphones,135,27
+2025-04-02,Africa,Headphones,136,8
+2025-04-02,Europe,Laptop,1361,420
+2025-04-03,America,Laptop,1317,184
+2025-04-03,Middle East,Headphones,145,31
+2025-04-03,Asia,Monitor,326,86
+2025-04-03,Europe,Monitor,266,60
+2025-04-03,Europe,Phone,854,274
+2025-04-03,America,Monitor,331,91
+2025-04-03,Middle East,Tablet,607,193
+2025-04-03,Europe,Laptop,1273,203
+2025-04-03,Asia,Monitor,363,97
+2025-04-03,Africa,Laptop,1120,208
+2025-04-03,America,Tablet,626,158
+2025-04-03,Europe,Phone,823,198
+2025-04-03,Africa,Phone,1003,295
+2025-04-03,Middle East,Laptop,1234,352
+2025-04-03,Asia,Phone,676,167
+2025-04-03,Africa,Phone,1017,208
+2025-04-03,Africa,Headphones,130,22
+2025-04-03,Africa,Tablet,501,82
+2025-04-03,Middle East,Phone,755,91
+2025-04-04,Europe,Monitor,300,84
+2025-04-04,Asia,Laptop,1036,338
+2025-04-04,Europe,Headphones,161,47
+2025-04-04,America,Laptop,1081,302
+2025-04-04,Asia,Monitor,250,70
+2025-04-04,Africa,Monitor,307,79
+2025-04-04,Middle East,Tablet,494,77
+2025-04-04,Europe,Tablet,653,100
+2025-04-04,Middle East,Headphones,160,19
+2025-04-04,America,Tablet,676,90
+2025-04-04,Africa,Headphones,162,42
+2025-04-04,Middle East,Phone,716,186
+2025-04-04,Africa,Headphones,155,28
+2025-04-04,Europe,Monitor,254,20
+2025-04-04,Asia,Phone,841,92
+2025-04-04,Europe,Laptop,1217,245
+2025-04-04,Asia,Phone,881,175
+2025-04-04,Middle East,Phone,760,206
+2025-04-04,Middle East,Tablet,630,152
+2025-04-04,Asia,Laptop,1284,144
+2025-04-05,Europe,Tablet,668,175
+2025-04-05,Middle East,Tablet,508,103
+2025-04-05,Asia,Laptop,1192,251
+2025-04-05,America,Laptop,1260,403
+2025-04-05,America,Headphones,174,22
+2025-04-05,Middle East,Monitor,327,102
+2025-04-05,Africa,Monitor,317,93
+2025-04-05,Middle East,Laptop,1562,455
+2025-04-05,Europe,Laptop,1244,364
+2025-04-06,Africa,Laptop,1226,271
+2025-04-06,Africa,Monitor,284,93
+2025-04-06,Asia,Headphones,131,42
+2025-04-06,Europe,Tablet,644,78
+2025-04-06,Middle East,Headphones,158,11
+2025-04-06,Europe,Monitor,328,92
+2025-04-06,America,Monitor,273,62
+2025-04-06,Africa,Phone,1034,190
+2025-04-06,Middle East,Phone,672,217
+2025-04-06,America,Tablet,776,170
+2025-04-06,Asia,Tablet,691,216
+2025-04-06,Middle East,Phone,710,132
+2025-04-06,Europe,Phone,947,320
+2025-04-07,Asia,Headphones,162,25
+2025-04-07,Asia,Headphones,194,35
+2025-04-07,Europe,Tablet,569,138
+2025-04-07,Asia,Phone,986,275
+2025-04-07,Middle East,Monitor,318,80
+2025-04-07,Africa,Phone,805,208
+2025-04-07,Middle East,Laptop,744,148
+2025-04-07,America,Tablet,621,86
+2025-04-07,Europe,Headphones,158,32
+2025-04-07,Asia,Monitor,378,124
+2025-04-07,Middle East,Tablet,558,116
+2025-04-07,Middle East,Tablet,593,111
+2025-04-07,Middle East,Monitor,308,51
+2025-04-07,America,Tablet,498,131
+2025-04-08,Africa,Phone,875,143
+2025-04-08,Middle East,Tablet,680,119
+2025-04-08,America,Headphones,155,43
+2025-04-08,Asia,Tablet,596,150
+2025-04-08,Middle East,Monitor,276,56
+2025-04-08,America,Tablet,581,97
+2025-04-08,Middle East,Tablet,584,65
+2025-04-08,Middle East,Tablet,555,111
+2025-04-08,Europe,Monitor,288,58
+2025-04-08,America,Monitor,297,75
+2025-04-08,Africa,Phone,904,157
+2025-04-08,Africa,Laptop,983,144
+2025-04-08,Middle East,Phone,741,144
+2025-04-09,Asia,Laptop,1061,137
+2025-04-09,Middle East,Headphones,139,32
+2025-04-09,America,Tablet,653,118
+2025-04-09,America,Tablet,562,87
+2025-04-09,America,Headphones,149,23
+2025-04-09,Middle East,Laptop,1303,123
+2025-04-09,Middle East,Monitor,283,68
+2025-04-09,Middle East,Monitor,308,125
+2025-04-09,Middle East,Monitor,315,47
+2025-04-09,Africa,Headphones,147,14
+2025-04-09,Africa,Laptop,1185,191
+2025-04-09,Asia,Monitor,341,61
+2025-04-09,Africa,Laptop,1178,206
+2025-04-09,Europe,Phone,1008,199
+2025-04-09,Asia,Phone,1019,282
+2025-04-10,Africa,Laptop,1286,316
+2025-04-10,Africa,Headphones,158,13
+2025-04-10,Asia,Headphones,143,39
+2025-04-10,Europe,Laptop,1191,144
+2025-04-10,Europe,Tablet,595,201
+2025-04-10,America,Monitor,356,76
+2025-04-10,Africa,Monitor,342,66
+2025-04-10,Africa,Monitor,223,34
+2025-04-10,America,Headphones,185,37
+2025-04-10,Asia,Headphones,144,28
+2025-04-10,Middle East,Monitor,385,128
+2025-04-10,Africa,Phone,1066,222
+2025-04-10,Asia,Laptop,1253,142
+2025-04-10,Middle East,Laptop,1465,202
+2025-04-10,Asia,Headphones,154,22
+2025-04-10,Europe,Laptop,1094,176
+2025-04-10,America,Tablet,545,99
+2025-04-10,Asia,Tablet,550,153
+2025-04-11,America,Monitor,250,58
+2025-04-11,Middle East,Tablet,709,130
+2025-04-11,Middle East,Laptop,1070,218
+2025-04-11,Middle East,Headphones,176,41
+2025-04-11,Asia,Laptop,1104,280
+2025-04-11,Asia,Laptop,1001,267
+2025-04-11,Europe,Laptop,1273,252
+2025-04-11,Asia,Laptop,1049,165
+2025-04-11,America,Phone,864,264
+2025-04-11,Africa,Phone,723,182
+2025-04-11,Africa,Phone,549,98
+2025-04-11,Asia,Monitor,298,46
+2025-04-11,Middle East,Headphones,128,22
+2025-04-11,America,Headphones,156,32
+2025-04-11,America,Phone,531,37
+2025-04-12,Middle East,Headphones,136,34
+2025-04-12,Europe,Monitor,176,32
+2025-04-12,America,Headphones,138,43
+2025-04-12,Africa,Headphones,141,34
+2025-04-12,Middle East,Laptop,1225,86
+2025-04-12,America,Phone,892,209
+2025-04-12,Asia,Laptop,1291,638
+2025-04-12,Africa,Laptop,824,280
+2025-04-12,Africa,Phone,765,183
+2025-04-12,Asia,Tablet,595,113
+2025-04-12,America,Headphones,137,33
+2025-04-12,Europe,Tablet,463,126
+2025-04-12,Middle East,Monitor,281,39
+2025-04-12,Asia,Monitor,279,85
+2025-04-12,Middle East,Monitor,275,67
+2025-04-12,Middle East,Monitor,267,72
+2025-04-12,Europe,Tablet,661,230
+2025-04-12,Asia,Headphones,146,38
+2025-04-13,America,Tablet,608,188
+2025-04-13,Africa,Monitor,267,72
+2025-04-13,Europe,Phone,776,167
+2025-04-13,Asia,Laptop,1216,288
+2025-04-13,America,Tablet,589,138
+2025-04-13,Europe,Phone,989,285
+2025-04-13,Asia,Phone,904,170
+2025-04-13,Africa,Headphones,129,37
+2025-04-13,Middle East,Monitor,339,109
+2025-04-13,America,Monitor,272,55
+2025-04-13,Middle East,Headphones,113,21
+2025-04-13,America,Headphones,172,32
+2025-04-13,Africa,Phone,876,181
+2025-04-13,Africa,Phone,838,117
+2025-04-13,Middle East,Tablet,607,30
+2025-04-13,America,Phone,777,82
+2025-04-13,Asia,Headphones,177,48
+2025-04-14,Europe,Tablet,642,209
+2025-04-14,Europe,Headphones,128,43
+2025-04-14,America,Phone,911,185
+2025-04-14,Middle East,Monitor,351,50
+2025-04-14,Africa,Headphones,131,23
+2025-04-14,Middle East,Headphones,138,20
+2025-04-14,Middle East,Headphones,177,35
+2025-04-14,Middle East,Phone,842,151
+2025-04-14,Europe,Monitor,218,52
+2025-04-14,Europe,Phone,570,122
+2025-04-14,Asia,Laptop,953,342
+2025-04-14,Asia,Phone,909,206
+2025-04-14,Africa,Tablet,713,114
+2025-04-14,America,Headphones,162,37
+2025-04-14,Africa,Headphones,155,47
+2025-04-14,Africa,Monitor,332,79
+2025-04-14,Europe,Monitor,225,34
+2025-04-15,Asia,Monitor,294,66
+2025-04-15,Asia,Monitor,249,96
+2025-04-15,Europe,Headphones,184,48
+2025-04-15,Africa,Phone,808,165
+2025-04-15,Middle East,Laptop,1028,231
+2025-04-15,America,Tablet,623,82
+2025-04-15,Europe,Headphones,157,32
+2025-04-15,Asia,Tablet,428,68
+2025-04-15,Europe,Headphones,140,49
+2025-04-16,America,Phone,866,109
+2025-04-16,Africa,Tablet,643,71
+2025-04-16,Africa,Headphones,174,32
+2025-04-16,America,Monitor,295,92
+2025-04-16,America,Phone,645,78
+2025-04-16,America,Laptop,1094,320
+2025-04-16,Africa,Tablet,463,23
+2025-04-16,Africa,Tablet,559,144
+2025-04-16,Africa,Monitor,354,66
+2025-04-17,Asia,Tablet,562,169
+2025-04-17,Asia,Monitor,215,41
+2025-04-17,Asia,Monitor,308,77
+2025-04-17,Europe,Phone,738,164
+2025-04-17,Middle East,Laptop,752,130
+2025-04-17,Asia,Phone,854,129
+2025-04-17,America,Phone,807,202
+2025-04-17,America,Tablet,569,131
+2025-04-17,America,Headphones,128,26
+2025-04-17,Middle East,Phone,873,201
+2025-04-18,Asia,Headphones,136,32
+2025-04-18,Middle East,Headphones,166,12
+2025-04-18,Europe,Laptop,1408,276
+2025-04-18,Middle East,Monitor,319,96
+2025-04-18,Asia,Tablet,476,81
+2025-04-18,Middle East,Headphones,143,23
+2025-04-18,Asia,Monitor,378,60
+2025-04-18,Europe,Laptop,1100,257
+2025-04-18,Middle East,Tablet,491,94
+2025-04-18,Europe,Monitor,314,61
+2025-04-18,Middle East,Phone,788,144
+2025-04-18,Middle East,Phone,618,149
+2025-04-18,Middle East,Tablet,757,167
+2025-04-18,Asia,Tablet,620,166
+2025-04-18,Asia,Monitor,242,82
+2025-04-18,Africa,Phone,824,275
+2025-04-18,Africa,Headphones,133,46
+2025-04-19,Asia,Laptop,1339,346
+2025-04-19,Europe,Laptop,1242,251
+2025-04-19,Middle East,Laptop,1416,325
+2025-04-19,Europe,Phone,563,79
+2025-04-19,Middle East,Headphones,145,35
+2025-04-19,Europe,Headphones,148,45
+2025-04-19,America,Phone,565,129
+2025-04-19,Asia,Phone,581,158
+2025-04-19,Asia,Laptop,1182,294
+2025-04-19,Asia,Tablet,522,161
+2025-04-19,Europe,Tablet,693,180
+2025-04-19,America,Laptop,1176,306
+2025-04-19,Middle East,Tablet,536,150
+2025-04-19,America,Headphones,187,55
+2025-04-19,Europe,Laptop,1068,261
+2025-04-19,Europe,Phone,644,167
+2025-04-19,Middle East,Laptop,1281,114
+2025-04-19,America,Monitor,247,49
+2025-04-19,America,Monitor,286,38
+2025-04-19,Middle East,Laptop,1270,301
+2025-04-20,Asia,Laptop,1165,194
+2025-04-20,Middle East,Phone,925,310
+2025-04-20,Middle East,Laptop,1112,196
+2025-04-20,America,Headphones,161,31
+2025-04-20,Europe,Laptop,1174,319
+2025-04-20,Europe,Tablet,428,133
+2025-04-20,Asia,Tablet,606,115
+2025-04-20,America,Headphones,147,31
+2025-04-21,America,Phone,592,192
+2025-04-21,Europe,Monitor,301,75
+2025-04-21,Africa,Laptop,1371,203
+2025-04-21,Africa,Phone,856,172
+2025-04-21,Middle East,Tablet,676,48
+2025-04-21,America,Phone,788,140
+2025-04-21,Middle East,Monitor,319,80
+2025-04-21,Middle East,Phone,715,121
+2025-04-21,Europe,Laptop,1180,185
+2025-04-21,America,Laptop,1351,262
+2025-04-21,Africa,Headphones,84,16
+2025-04-21,Asia,Headphones,126,13
+2025-04-21,Asia,Phone,651,148
+2025-04-21,America,Tablet,719,173
+2025-04-21,Europe,Phone,727,183
+2025-04-21,Africa,Monitor,279,47
+2025-04-21,Africa,Monitor,248,24
+2025-04-21,Asia,Laptop,1129,260
+2025-04-21,Asia,Phone,788,150
+2025-04-21,Africa,Monitor,257,67
+2025-04-22,America,Headphones,120,32
+2025-04-22,Asia,Laptop,1019,170
+2025-04-22,America,Headphones,116,21
+2025-04-22,Middle East,Laptop,1375,352
+2025-04-22,America,Headphones,172,44
+2025-04-22,Africa,Laptop,1001,197
+2025-04-22,Africa,Laptop,1059,331
+2025-04-22,Asia,Tablet,492,139
+2025-04-22,America,Headphones,170,59
+2025-04-22,Africa,Headphones,140,37
+2025-04-22,Asia,Monitor,402,71
+2025-04-22,America,Headphones,115,10
+2025-04-22,Europe,Laptop,1328,117
+2025-04-22,Africa,Laptop,1132,283
+2025-04-22,Europe,Tablet,616,153
+2025-04-22,America,Laptop,1240,383
+2025-04-23,Middle East,Monitor,257,44
+2025-04-23,Asia,Monitor,265,73
+2025-04-23,Middle East,Headphones,170,42
+2025-04-23,Middle East,Laptop,1413,194
+2025-04-23,Africa,Monitor,375,122
+2025-04-23,Africa,Phone,888,306
+2025-04-23,Asia,Laptop,901,165
+2025-04-23,Asia,Laptop,1067,288
+2025-04-24,America,Phone,673,183
+2025-04-24,Africa,Tablet,723,194
+2025-04-24,Middle East,Monitor,312,47
+2025-04-24,Europe,Tablet,523,160
+2025-04-24,Middle East,Phone,893,194
+2025-04-24,Europe,Phone,749,58
+2025-04-24,Europe,Headphones,125,44
+2025-04-24,Europe,Headphones,121,28
+2025-04-24,Africa,Monitor,345,45
+2025-04-24,Europe,Tablet,616,175
+2025-04-24,America,Laptop,1202,505
+2025-04-24,Europe,Phone,599,176
+2025-04-24,Europe,Phone,779,213
+2025-04-24,Middle East,Tablet,639,107
+2025-04-24,Africa,Monitor,310,27
+2025-04-24,Asia,Phone,872,210
+2025-04-25,America,Tablet,657,193
+2025-04-25,Europe,Laptop,1266,291
+2025-04-25,Asia,Headphones,130,22
+2025-04-25,Asia,Monitor,353,113
+2025-04-25,Europe,Tablet,578,129
+2025-04-25,Africa,Laptop,1037,313
+2025-04-25,Middle East,Headphones,164,58
+2025-04-25,Africa,Tablet,520,100
+2025-04-25,Europe,Headphones,155,41
+2025-04-25,Africa,Phone,774,122
+2025-04-25,Asia,Phone,905,244
+2025-04-25,Asia,Laptop,1035,325
+2025-04-25,Africa,Laptop,1410,323
+2025-04-26,Africa,Laptop,1214,314
+2025-04-26,Europe,Laptop,1044,231
+2025-04-26,America,Laptop,812,228
+2025-04-26,Middle East,Tablet,459,149
+2025-04-26,Middle East,Phone,760,155
+2025-04-26,America,Laptop,1087,217
+2025-04-26,Africa,Headphones,181,9
+2025-04-26,America,Tablet,714,173
+2025-04-26,America,Headphones,122,17
+2025-04-26,Asia,Tablet,750,115
+2025-04-26,Europe,Monitor,248,74
+2025-04-27,Europe,Monitor,315,48
+2025-04-27,Europe,Phone,825,122
+2025-04-27,America,Monitor,349,102
+2025-04-27,Europe,Headphones,161,39
+2025-04-27,Europe,Headphones,189,41
+2025-04-27,Asia,Tablet,493,123
+2025-04-27,Asia,Laptop,1575,234
+2025-04-27,Africa,Headphones,141,35
+2025-04-27,Europe,Tablet,595,89
+2025-04-27,America,Tablet,700,267
+2025-04-27,Africa,Tablet,617,96
+2025-04-27,Africa,Phone,614,146
+2025-04-27,Middle East,Tablet,699,177
+2025-04-28,Middle East,Phone,799,142
+2025-04-28,Africa,Phone,668,185
+2025-04-28,America,Laptop,1364,152
+2025-04-28,Middle East,Laptop,1486,386
+2025-04-28,America,Monitor,362,45
+2025-04-28,Asia,Laptop,954,199
+2025-04-28,Asia,Laptop,1290,446
+2025-04-28,Middle East,Tablet,663,134
+2025-04-28,Europe,Phone,676,206
+2025-04-28,Africa,Phone,684,228
+2025-04-28,Middle East,Headphones,143,47
+2025-04-28,Europe,Phone,881,185
+2025-04-28,Asia,Laptop,1106,216
+2025-04-28,Europe,Phone,851,191
+2025-04-28,Africa,Headphones,136,28
+2025-04-28,Asia,Headphones,151,10
+2025-04-28,Europe,Monitor,320,48
+2025-04-29,Africa,Phone,661,67
+2025-04-29,Middle East,Laptop,877,109
+2025-04-29,Africa,Monitor,268,95
+2025-04-29,Europe,Headphones,138,32
+2025-04-29,America,Phone,848,194
+2025-04-29,Asia,Tablet,593,80
+2025-04-29,Asia,Headphones,182,63
+2025-04-29,Asia,Tablet,448,66
+2025-04-29,Middle East,Tablet,574,87
+2025-04-30,Europe,Phone,860,145
+2025-04-30,America,Monitor,397,120
+2025-04-30,Europe,Phone,825,240
+2025-04-30,Europe,Phone,932,168
+2025-04-30,Middle East,Headphones,131,29
+2025-04-30,Asia,Headphones,169,38
+2025-04-30,Europe,Monitor,229,37
+2025-04-30,Asia,Phone,791,169
+2025-04-30,Middle East,Tablet,777,95
+2025-04-30,Middle East,Tablet,645,209
+2025-04-30,Europe,Laptop,1608,308
+2025-05-01,Asia,Monitor,322,83
+2025-05-01,Europe,Phone,823,175
+2025-05-01,Asia,Phone,852,42
+2025-05-01,Europe,Phone,881,201
+2025-05-01,Asia,Headphones,144,52
+2025-05-01,Africa,Laptop,1078,206
+2025-05-01,Asia,Tablet,779,126
+2025-05-01,America,Laptop,1100,230
+2025-05-01,Middle East,Headphones,168,39
+2025-05-01,Africa,Monitor,241,44
+2025-05-02,Europe,Headphones,136,29
+2025-05-02,Europe,Phone,851,212
+2025-05-02,Europe,Laptop,880,259
+2025-05-02,Europe,Phone,830,263
+2025-05-02,America,Phone,853,253
+2025-05-02,Middle East,Tablet,641,201
+2025-05-02,Europe,Monitor,323,68
+2025-05-02,Africa,Tablet,804,226
+2025-05-02,Europe,Laptop,1303,170
+2025-05-02,Europe,Phone,645,155
+2025-05-02,Middle East,Phone,817,144
+2025-05-03,Asia,Laptop,1225,405
+2025-05-03,Europe,Headphones,165,23
+2025-05-03,Europe,Phone,786,128
+2025-05-03,Africa,Headphones,141,26
+2025-05-03,Middle East,Headphones,139,18
+2025-05-03,Europe,Headphones,147,26
+2025-05-03,Middle East,Phone,448,162
+2025-05-03,Asia,Phone,930,180
+2025-05-03,America,Tablet,601,82
+2025-05-04,Middle East,Phone,1003,353
+2025-05-04,Europe,Monitor,307,89
+2025-05-04,Africa,Monitor,307,38
+2025-05-04,America,Tablet,562,128
+2025-05-04,Middle East,Headphones,139,28
+2025-05-04,Africa,Headphones,147,31
+2025-05-04,Europe,Laptop,1209,176
+2025-05-04,Asia,Headphones,133,17
+2025-05-04,America,Headphones,172,12
+2025-05-04,America,Monitor,351,111
+2025-05-04,America,Monitor,286,14
+2025-05-04,Europe,Headphones,141,30
+2025-05-05,Asia,Headphones,127,23
+2025-05-05,Africa,Headphones,184,49
+2025-05-05,Asia,Monitor,258,27
+2025-05-05,Africa,Tablet,570,116
+2025-05-05,Middle East,Tablet,644,117
+2025-05-05,America,Laptop,1292,459
+2025-05-05,Asia,Monitor,336,72
+2025-05-05,America,Laptop,1167,227
+2025-05-05,Asia,Laptop,1412,248
+2025-05-05,Middle East,Monitor,302,67
+2025-05-05,Asia,Monitor,277,34
+2025-05-05,America,Phone,838,180
+2025-05-05,Europe,Phone,860,157
+2025-05-05,America,Tablet,709,112
+2025-05-05,Africa,Laptop,1508,147
+2025-05-05,America,Monitor,319,80
+2025-05-05,Middle East,Tablet,528,131
+2025-05-05,America,Phone,953,61
+2025-05-05,America,Monitor,322,16
+2025-05-05,Asia,Tablet,513,171
+2025-05-06,Europe,Tablet,547,75
+2025-05-06,Africa,Monitor,291,106
+2025-05-06,America,Monitor,217,31
+2025-05-06,America,Headphones,183,64
+2025-05-06,Africa,Tablet,590,78
+2025-05-06,America,Headphones,197,65
+2025-05-06,Europe,Laptop,1322,215
+2025-05-06,Europe,Phone,794,165
+2025-05-06,Africa,Phone,839,269
+2025-05-06,Europe,Monitor,339,49
+2025-05-06,Middle East,Laptop,1447,350
+2025-05-06,Asia,Monitor,330,106
+2025-05-06,America,Phone,666,144
+2025-05-06,Asia,Phone,736,81
+2025-05-06,Asia,Laptop,1262,499
+2025-05-06,Europe,Phone,579,126
+2025-05-06,Africa,Phone,876,200
+2025-05-07,Europe,Monitor,294,37
+2025-05-07,Asia,Laptop,1241,207
+2025-05-07,Asia,Headphones,100,30
+2025-05-07,Africa,Laptop,1372,306
+2025-05-07,Asia,Tablet,620,183
+2025-05-07,Asia,Phone,826,233
+2025-05-07,America,Headphones,143,44
+2025-05-07,Middle East,Tablet,628,146
+2025-05-07,America,Monitor,242,58
+2025-05-07,Africa,Tablet,525,92
+2025-05-07,America,Monitor,263,38
+2025-05-07,America,Headphones,197,61
+2025-05-07,Asia,Tablet,772,103
+2025-05-07,America,Phone,808,104
+2025-05-07,Europe,Monitor,268,41
+2025-05-07,Middle East,Monitor,355,68
+2025-05-07,Europe,Phone,928,243
+2025-05-07,Africa,Tablet,807,93
+2025-05-07,Africa,Phone,951,285
+2025-05-07,Africa,Laptop,1024,297
+2025-05-08,America,Tablet,630,128
+2025-05-08,Europe,Phone,701,118
+2025-05-08,Asia,Tablet,784,172
+2025-05-08,America,Laptop,1340,220
+2025-05-08,Asia,Headphones,132,39
+2025-05-08,Europe,Tablet,478,91
+2025-05-08,America,Phone,804,183
+2025-05-08,Europe,Tablet,583,144
+2025-05-08,Asia,Laptop,1324,359
+2025-05-08,Europe,Laptop,1022,204
+2025-05-08,Middle East,Headphones,176,49
+2025-05-08,Middle East,Phone,635,155
+2025-05-08,Middle East,Headphones,105,23
+2025-05-08,Middle East,Tablet,770,118
+2025-05-08,Africa,Headphones,131,35
+2025-05-09,Middle East,Monitor,230,40
+2025-05-09,America,Phone,871,152
+2025-05-09,Middle East,Laptop,1157,314
+2025-05-09,Europe,Tablet,637,152
+2025-05-09,Europe,Tablet,569,139
+2025-05-09,Asia,Laptop,1177,296
+2025-05-09,Europe,Tablet,555,115
+2025-05-09,America,Headphones,127,27
+2025-05-09,America,Laptop,1054,149
+2025-05-10,Europe,Tablet,623,146
+2025-05-10,Africa,Monitor,335,63
+2025-05-10,Middle East,Laptop,1273,329
+2025-05-10,Middle East,Phone,853,138
+2025-05-10,Africa,Headphones,153,37
+2025-05-10,America,Laptop,1201,88
+2025-05-10,Europe,Tablet,614,230
+2025-05-10,America,Phone,756,127
+2025-05-10,Middle East,Monitor,316,76
+2025-05-10,Africa,Tablet,707,93
+2025-05-10,Asia,Tablet,665,173
+2025-05-10,America,Laptop,1174,286
+2025-05-10,Europe,Headphones,173,48
+2025-05-10,Africa,Monitor,248,68
+2025-05-10,Middle East,Phone,792,178
+2025-05-10,Europe,Tablet,606,126
+2025-05-11,Middle East,Laptop,1414,302
+2025-05-11,Asia,Monitor,249,47
+2025-05-11,Middle East,Phone,821,251
+2025-05-11,Europe,Laptop,1308,209
+2025-05-11,America,Phone,1098,261
+2025-05-11,Asia,Laptop,1429,299
+2025-05-11,Middle East,Laptop,1296,361
+2025-05-11,Asia,Headphones,177,52
+2025-05-12,Middle East,Tablet,678,134
+2025-05-12,Europe,Monitor,274,66
+2025-05-12,Middle East,Phone,911,186
+2025-05-12,Asia,Headphones,173,55
+2025-05-12,Asia,Phone,690,111
+2025-05-12,Middle East,Laptop,1174,283
+2025-05-12,Asia,Headphones,138,43
+2025-05-12,Middle East,Tablet,638,142
+2025-05-12,America,Tablet,470,60
+2025-05-12,Africa,Laptop,1250,88
+2025-05-12,America,Laptop,1382,288
+2025-05-12,Europe,Tablet,891,339
+2025-05-12,Africa,Headphones,145,30
+2025-05-12,Africa,Phone,919,311
+2025-05-12,Africa,Laptop,905,85
+2025-05-13,Africa,Headphones,136,35
+2025-05-13,Africa,Headphones,161,47
+2025-05-13,Africa,Phone,656,37
+2025-05-13,Middle East,Tablet,677,109
+2025-05-13,Europe,Headphones,104,23
+2025-05-13,Europe,Monitor,335,70
+2025-05-13,Africa,Monitor,279,58
+2025-05-13,Africa,Monitor,283,35
+2025-05-13,America,Laptop,1071,274
+2025-05-13,Middle East,Phone,838,194
+2025-05-13,America,Phone,680,140
+2025-05-13,America,Phone,538,125
+2025-05-13,Europe,Headphones,182,21
+2025-05-13,Europe,Headphones,136,33
+2025-05-14,America,Monitor,356,67
+2025-05-14,Asia,Tablet,537,44
+2025-05-14,Europe,Laptop,1218,442
+2025-05-14,Middle East,Monitor,312,68
+2025-05-14,Middle East,Monitor,314,68
+2025-05-14,Asia,Tablet,526,146
+2025-05-14,Africa,Headphones,155,34
+2025-05-14,Europe,Monitor,256,79
+2025-05-14,Africa,Monitor,329,59
+2025-05-14,Middle East,Laptop,1380,255
+2025-05-14,Middle East,Phone,706,117
+2025-05-15,Africa,Monitor,220,55
+2025-05-15,Africa,Laptop,870,116
+2025-05-15,Europe,Monitor,206,44
+2025-05-15,Europe,Tablet,586,115
+2025-05-15,Africa,Tablet,506,69
+2025-05-15,Middle East,Tablet,641,116
+2025-05-15,Middle East,Headphones,157,24
+2025-05-15,Africa,Monitor,308,95
+2025-05-15,Middle East,Laptop,1305,249
+2025-05-15,America,Tablet,623,126
+2025-05-16,America,Monitor,300,59
+2025-05-16,Africa,Headphones,146,34
+2025-05-16,Europe,Headphones,127,18
+2025-05-16,Asia,Phone,633,68
+2025-05-16,Europe,Headphones,122,28
+2025-05-16,Asia,Tablet,519,132
+2025-05-16,Europe,Tablet,603,49
+2025-05-16,Asia,Tablet,658,182
+2025-05-16,Asia,Headphones,127,31
+2025-05-16,Europe,Phone,697,158
+2025-05-16,America,Tablet,486,45
+2025-05-16,Middle East,Tablet,565,119
+2025-05-16,Asia,Headphones,141,19
+2025-05-16,Africa,Laptop,1128,269
+2025-05-17,Middle East,Phone,794,184
+2025-05-17,Middle East,Headphones,134,40
+2025-05-17,Africa,Tablet,494,125
+2025-05-17,Europe,Monitor,353,89
+2025-05-17,America,Laptop,1163,212
+2025-05-17,Asia,Monitor,346,41
+2025-05-17,Middle East,Phone,683,131
+2025-05-17,Africa,Monitor,355,87
+2025-05-17,Europe,Phone,683,135
+2025-05-17,America,Phone,726,123
+2025-05-17,Europe,Phone,917,113
+2025-05-18,Middle East,Laptop,1489,413
+2025-05-18,Asia,Phone,930,174
+2025-05-18,Asia,Tablet,586,70
+2025-05-18,Middle East,Monitor,276,70
+2025-05-18,Middle East,Laptop,1433,204
+2025-05-18,Europe,Phone,756,158
+2025-05-18,Asia,Headphones,118,30
+2025-05-18,Africa,Headphones,133,27
+2025-05-19,Middle East,Monitor,279,45
+2025-05-19,Africa,Tablet,599,122
+2025-05-19,Asia,Phone,755,127
+2025-05-19,Asia,Laptop,1257,422
+2025-05-19,Asia,Laptop,1225,354
+2025-05-19,Middle East,Laptop,949,219
+2025-05-19,America,Monitor,250,29
+2025-05-19,America,Phone,711,215
+2025-05-19,America,Phone,914,216
+2025-05-19,Asia,Headphones,115,23
+2025-05-20,Europe,Laptop,1254,291
+2025-05-20,Middle East,Phone,578,91
+2025-05-20,America,Monitor,297,76
+2025-05-20,Europe,Phone,536,111
+2025-05-20,Asia,Monitor,306,85
+2025-05-20,Asia,Tablet,662,172
+2025-05-20,Middle East,Headphones,132,11
+2025-05-20,Asia,Headphones,141,40
+2025-05-20,Asia,Phone,967,260
+2025-05-20,Middle East,Tablet,638,157
+2025-05-20,Africa,Monitor,274,57
+2025-05-20,Middle East,Monitor,375,57
+2025-05-20,Europe,Laptop,1490,294
+2025-05-20,Africa,Tablet,719,87
+2025-05-20,Africa,Monitor,326,54
+2025-05-20,Africa,Tablet,472,111
+2025-05-21,Europe,Headphones,172,27
+2025-05-21,Europe,Tablet,465,99
+2025-05-21,Asia,Tablet,592,152
+2025-05-21,Asia,Tablet,685,147
+2025-05-21,Asia,Phone,1022,240
+2025-05-21,America,Monitor,284,30
+2025-05-21,America,Laptop,1152,226
+2025-05-21,Africa,Headphones,171,43
+2025-05-21,Asia,Phone,658,152
+2025-05-21,Europe,Headphones,165,53
+2025-05-21,Asia,Tablet,679,185
+2025-05-21,Middle East,Headphones,151,37
+2025-05-22,Europe,Monitor,356,45
+2025-05-22,Africa,Phone,758,125
+2025-05-22,Asia,Phone,845,258
+2025-05-22,Africa,Headphones,136,7
+2025-05-22,Asia,Monitor,281,79
+2025-05-22,Asia,Phone,864,215
+2025-05-22,Africa,Phone,766,99
+2025-05-22,Asia,Laptop,1292,208
+2025-05-22,Middle East,Phone,1062,276
+2025-05-22,Asia,Monitor,273,48
+2025-05-22,America,Tablet,591,120
+2025-05-22,Europe,Phone,934,217
+2025-05-22,Asia,Phone,712,250
+2025-05-22,Asia,Headphones,151,41
+2025-05-23,Asia,Tablet,545,133
+2025-05-23,Asia,Monitor,313,27
+2025-05-23,Asia,Headphones,195,60
+2025-05-23,Europe,Headphones,141,20
+2025-05-23,Europe,Monitor,315,71
+2025-05-23,Africa,Monitor,316,73
+2025-05-23,Europe,Headphones,161,51
+2025-05-23,America,Monitor,325,47
+2025-05-23,Europe,Headphones,180,60
+2025-05-23,Africa,Tablet,883,124
+2025-05-23,Middle East,Laptop,1243,92
+2025-05-23,America,Phone,866,157
+2025-05-23,America,Tablet,773,128
+2025-05-23,Middle East,Monitor,223,41
+2025-05-23,Middle East,Phone,562,153
+2025-05-23,Asia,Phone,552,122
+2025-05-23,Europe,Headphones,103,20
+2025-05-23,Asia,Phone,997,244
+2025-05-23,Asia,Laptop,1044,227
+2025-05-23,Europe,Headphones,150,37
+2025-05-24,America,Phone,635,166
+2025-05-24,Africa,Phone,475,83
+2025-05-24,Middle East,Laptop,1112,293
+2025-05-24,America,Monitor,301,36
+2025-05-24,Middle East,Headphones,127,29
+2025-05-24,Middle East,Headphones,148,26
+2025-05-24,Middle East,Headphones,139,37
+2025-05-24,Europe,Laptop,1106,236
+2025-05-24,Africa,Phone,1060,127
+2025-05-24,Asia,Laptop,866,238
+2025-05-24,Asia,Monitor,269,53
+2025-05-24,America,Laptop,1059,213
+2025-05-25,Europe,Phone,991,273
+2025-05-25,America,Tablet,677,81
+2025-05-25,Asia,Phone,661,33
+2025-05-25,Europe,Headphones,131,37
+2025-05-25,Africa,Monitor,323,66
+2025-05-25,Asia,Phone,797,136
+2025-05-25,Europe,Laptop,1236,338
+2025-05-25,Asia,Tablet,454,109
+2025-05-25,Middle East,Monitor,341,65
+2025-05-25,Africa,Monitor,331,138
+2025-05-25,Asia,Headphones,147,36
+2025-05-25,America,Tablet,533,124
+2025-05-25,Middle East,Tablet,641,149
+2025-05-25,America,Phone,677,158
+2025-05-25,Middle East,Laptop,1463,367
+2025-05-25,America,Phone,915,186
+2025-05-25,America,Phone,889,212
+2025-05-25,Europe,Monitor,257,62
+2025-05-26,America,Laptop,1021,179
+2025-05-26,Asia,Laptop,1234,297
+2025-05-26,Middle East,Tablet,492,144
+2025-05-26,Africa,Monitor,325,55
+2025-05-26,Europe,Monitor,230,48
+2025-05-26,Europe,Laptop,1119,255
+2025-05-26,Europe,Laptop,1134,90
+2025-05-26,Europe,Headphones,141,28
+2025-05-26,Middle East,Headphones,164,28
+2025-05-26,Europe,Monitor,375,32
+2025-05-26,Asia,Headphones,179,36
+2025-05-26,America,Phone,903,203
+2025-05-26,Europe,Tablet,702,135
+2025-05-26,Middle East,Laptop,1002,320
+2025-05-26,Africa,Tablet,589,138
+2025-05-26,Africa,Monitor,355,52
+2025-05-27,America,Headphones,163,29
+2025-05-27,Europe,Monitor,294,66
+2025-05-27,Africa,Laptop,929,153
+2025-05-27,Asia,Laptop,1443,406
+2025-05-27,Europe,Headphones,148,35
+2025-05-27,America,Monitor,286,90
+2025-05-27,America,Tablet,581,137
+2025-05-27,Africa,Phone,937,155
+2025-05-27,Asia,Headphones,185,20
+2025-05-27,Asia,Phone,995,192
+2025-05-27,Europe,Monitor,289,25
+2025-05-27,Middle East,Phone,745,109
+2025-05-27,Middle East,Tablet,545,114
+2025-05-27,America,Laptop,1372,321
+2025-05-27,Europe,Laptop,1255,179
+2025-05-27,Europe,Monitor,260,89
+2025-05-27,Middle East,Phone,711,238
+2025-05-27,Europe,Monitor,289,63
+2025-05-27,Europe,Laptop,1392,430
+2025-05-28,America,Headphones,147,28
+2025-05-28,Asia,Tablet,594,144
+2025-05-28,Middle East,Laptop,1360,299
+2025-05-28,Europe,Phone,874,292
+2025-05-28,Europe,Tablet,634,153
+2025-05-28,Asia,Tablet,463,23
+2025-05-28,Middle East,Laptop,1269,270
+2025-05-28,Europe,Laptop,1107,262
+2025-05-28,Europe,Phone,792,236
+2025-05-28,America,Tablet,607,101
+2025-05-28,Asia,Headphones,172,35
+2025-05-28,Africa,Tablet,647,120
+2025-05-29,Europe,Tablet,541,122
+2025-05-29,Asia,Phone,801,203
+2025-05-29,Europe,Headphones,143,13
+2025-05-29,Middle East,Headphones,140,38
+2025-05-29,Asia,Headphones,143,28
+2025-05-29,Middle East,Headphones,172,29
+2025-05-29,America,Laptop,922,192
+2025-05-29,America,Laptop,1112,169
+2025-05-29,America,Laptop,1168,297
+2025-05-29,Middle East,Monitor,299,72
+2025-05-29,Middle East,Monitor,381,74
+2025-05-29,Middle East,Phone,833,153
+2025-05-29,Africa,Headphones,130,23
+2025-05-29,Asia,Monitor,278,68
+2025-05-29,Europe,Phone,1081,183
+2025-05-29,Middle East,Headphones,140,30
+2025-05-29,Europe,Headphones,158,37
+2025-05-29,Middle East,Laptop,1431,71
+2025-05-29,Europe,Tablet,385,71
+2025-05-30,Asia,Laptop,1397,154
+2025-05-30,Africa,Monitor,164,42
+2025-05-30,Africa,Phone,829,119
+2025-05-30,Asia,Monitor,255,38
+2025-05-30,Africa,Monitor,304,53
+2025-05-30,Europe,Headphones,161,8
+2025-05-30,America,Headphones,130,18
+2025-05-30,Asia,Headphones,144,26
+2025-05-30,America,Monitor,335,30
+2025-05-30,Africa,Laptop,1208,312
+2025-05-30,Europe,Phone,1022,190
+2025-05-30,Africa,Headphones,157,14
+2025-05-30,Middle East,Phone,512,142
+2025-05-30,Europe,Headphones,149,45
+2025-05-30,Asia,Phone,635,162
+2025-05-30,Asia,Tablet,768,191
+2025-05-30,Europe,Monitor,312,68
+2025-05-30,America,Monitor,229,72
